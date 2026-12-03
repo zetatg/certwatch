@@ -1,0 +1,12 @@
+[project]
+name = "certwatch"
+version = "1.0.0"
+description = "Check TLS certificate chains and warn before they expire."
+requires-python = ">=3.9"
+license = { text = "MIT" }
+
+[project.scripts]
+certwatch = "certwatch.__main__:main"
+
+[tool.setuptools]
+packages = ["certwatch"]

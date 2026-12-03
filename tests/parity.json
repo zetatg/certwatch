@@ -1,0 +1,7214 @@
+{
+ "parse": {
+  "chain.pem": [
+   {
+    "subject": {
+     "CN": "test.local"
+    },
+    "issuer": {
+     "C": "KZ",
+     "O": "certwatch test",
+     "CN": "certwatch Test Intermediate"
+    },
+    "serial": "48bace1a8ecac4aa2b124adedcf1edc5b5d73ee2",
+    "not_before": 1796319261,
+    "not_after": 1830620061,
+    "sig_alg": "sha256WithRSA",
+    "key_type": "RSA",
+    "key_bits": 2048,
+    "curve": null,
+    "san_dns": [
+     "test.local",
+     "*.test.local"
+    ],
+    "san_ip": [
+     "127.0.0.1"
+    ],
+    "is_ca": false,
+    "subject_raw": "3113301106035504030c0a746573742e6c6f63616c",
+    "issuer_raw": "310b3009060355040613024b5a31173015060355040a0c0e63657274776174636820746573743124302206035504030c1b636572747761746368205465737420496e7465726d656469617465",
+    "sha256": "64d02d98c7488b6ec7723f3a5433a9e00d3bca1c6b4a1abaf1fa5f2cdb0c8a18"
+   },
+   {
+    "subject": {
+     "C": "KZ",
+     "O": "certwatch test",
+     "CN": "certwatch Test Intermediate"
+    },
+    "issuer": {
+     "C": "KZ",
+     "O": "certwatch test",
+     "CN": "certwatch Test Root"
+    },
+    "serial": "06c42745c3c65664f28ef8d27285d6d946b904b1",
+    "not_before": 1796319261,
+    "not_after": 1953999261,
+    "sig_alg": "sha256WithRSA",
+    "key_type": "RSA",
+    "key_bits": 2048,
+    "curve": null,
+    "san_dns": [],
+    "san_ip": [],
+    "is_ca": true,
+    "subject_raw": "310b3009060355040613024b5a31173015060355040a0c0e63657274776174636820746573743124302206035504030c1b636572747761746368205465737420496e7465726d656469617465",
+    "issuer_raw": "310b3009060355040613024b5a31173015060355040a0c0e6365727477617463682074657374311c301a06035504030c13636572747761746368205465737420526f6f74",
+    "sha256": "27c38f299f3b68ae9647fd15547b8bb09de78010ad2ca4eb157935cdb8ecc5d7"
+   }
+  ],
+  "leaf.pem": [
+   {
+    "subject": {
+     "CN": "test.local"
+    },
+    "issuer": {
+     "C": "KZ",
+     "O": "certwatch test",
+     "CN": "certwatch Test Intermediate"
+    },
+    "serial": "48bace1a8ecac4aa2b124adedcf1edc5b5d73ee2",
+    "not_before": 1796319261,
+    "not_after": 1830620061,
+    "sig_alg": "sha256WithRSA",
+    "key_type": "RSA",
+    "key_bits": 2048,
+    "curve": null,
+    "san_dns": [
+     "test.local",
+     "*.test.local"
+    ],
+    "san_ip": [
+     "127.0.0.1"
+    ],
+    "is_ca": false,
+    "subject_raw": "3113301106035504030c0a746573742e6c6f63616c",
+    "issuer_raw": "310b3009060355040613024b5a31173015060355040a0c0e63657274776174636820746573743124302206035504030c1b636572747761746368205465737420496e7465726d656469617465",
+    "sha256": "64d02d98c7488b6ec7723f3a5433a9e00d3bca1c6b4a1abaf1fa5f2cdb0c8a18"
+   }
+  ],
+  "intermediate.pem": [
+   {
+    "subject": {
+     "C": "KZ",
+     "O": "certwatch test",
+     "CN": "certwatch Test Intermediate"
+    },
+    "issuer": {
+     "C": "KZ",
+     "O": "certwatch test",
+     "CN": "certwatch Test Root"
+    },
+    "serial": "06c42745c3c65664f28ef8d27285d6d946b904b1",
+    "not_before": 1796319261,
+    "not_after": 1953999261,
+    "sig_alg": "sha256WithRSA",
+    "key_type": "RSA",
+    "key_bits": 2048,
+    "curve": null,
+    "san_dns": [],
+    "san_ip": [],
+    "is_ca": true,
+    "subject_raw": "310b3009060355040613024b5a31173015060355040a0c0e63657274776174636820746573743124302206035504030c1b636572747761746368205465737420496e7465726d656469617465",
+    "issuer_raw": "310b3009060355040613024b5a31173015060355040a0c0e6365727477617463682074657374311c301a06035504030c13636572747761746368205465737420526f6f74",
+    "sha256": "27c38f299f3b68ae9647fd15547b8bb09de78010ad2ca4eb157935cdb8ecc5d7"
+   }
+  ],
+  "root.pem": [
+   {
+    "subject": {
+     "C": "KZ",
+     "O": "certwatch test",
+     "CN": "certwatch Test Root"
+    },
+    "issuer": {
+     "C": "KZ",
+     "O": "certwatch test",
+     "CN": "certwatch Test Root"
+    },
+    "serial": "64c34d2f85aef0827a08a9f9a6268855da1a004b",
+    "not_before": 1796319261,
+    "not_after": 2111679261,
+    "sig_alg": "sha256WithRSA",
+    "key_type": "RSA",
+    "key_bits": 2048,
+    "curve": null,
+    "san_dns": [],
+    "san_ip": [],
+    "is_ca": true,
+    "subject_raw": "310b3009060355040613024b5a31173015060355040a0c0e6365727477617463682074657374311c301a06035504030c13636572747761746368205465737420526f6f74",
+    "issuer_raw": "310b3009060355040613024b5a31173015060355040a0c0e6365727477617463682074657374311c301a06035504030c13636572747761746368205465737420526f6f74",
+    "sha256": "090988d389192d49200f33c29a530a7ce40a0df32a9ab3b7c55a7892f6c4aac4"
+   }
+  ],
+  "weak.pem": [
+   {
+    "subject": {
+     "CN": "weak.test.local"
+    },
+    "issuer": {
+     "C": "KZ",
+     "O": "certwatch test",
+     "CN": "certwatch Test Intermediate"
+    },
+    "serial": "48bace1a8ecac4aa2b124adedcf1edc5b5d73ee4",
+    "not_before": 1796319261,
+    "not_after": 1804095261,
+    "sig_alg": "sha1WithRSA",
+    "key_type": "RSA",
+    "key_bits": 1024,
+    "curve": null,
+    "san_dns": [
+     "weak.test.local"
+    ],
+    "san_ip": [],
+    "is_ca": false,
+    "subject_raw": "3118301606035504030c0f7765616b2e746573742e6c6f63616c",
+    "issuer_raw": "310b3009060355040613024b5a31173015060355040a0c0e63657274776174636820746573743124302206035504030c1b636572747761746368205465737420496e7465726d656469617465",
+    "sha256": "d861947713b1b4d017af49767ea18994c4c6cd07c2cf5cab9d51887eb7185d6f"
+   }
+  ],
+  "selfsigned-ec.pem": [
+   {
+    "subject": {
+     "O": "Home Lab",
+     "CN": "nas.home"
+    },
+    "issuer": {
+     "O": "Home Lab",
+     "CN": "nas.home"
+    },
+    "serial": "6c9d6d4b665a873c4d57ed2f754f44cd108ce963",
+    "not_before": 1796319261,
+    "not_after": 1798911261,
+    "sig_alg": "ecdsa-with-SHA256",
+    "key_type": "EC",
+    "key_bits": 256,
+    "curve": "P-256",
+    "san_dns": [
+     "nas.home"
+    ],
+    "san_ip": [],
+    "is_ca": true,
+    "subject_raw": "3111300f060355040a0c08486f6d65204c61623111300f06035504030c086e61732e686f6d65",
+    "issuer_raw": "3111300f060355040a0c08486f6d65204c61623111300f06035504030c086e61732e686f6d65",
+    "sha256": "22c11a554325fc3ef16848c9980e63bab9fa5429104c2ea1671e12256d33a38c"
+   }
+  ],
+  "ed25519.pem": [
+   {
+    "subject": {
+     "CN": "ed.test"
+    },
+    "issuer": {
+     "CN": "ed.test"
+    },
+    "serial": "184759df627a9b39078ebf959253ea7032f6ea89",
+    "not_before": 1796319261,
+    "not_after": 1798911261,
+    "sig_alg": "Ed25519",
+    "key_type": "Ed25519",
+    "key_bits": 256,
+    "curve": null,
+    "san_dns": [],
+    "san_ip": [],
+    "is_ca": true,
+    "subject_raw": "3110300e06035504030c0765642e74657374",
+    "issuer_raw": "3110300e06035504030c0765642e74657374",
+    "sha256": "48cad765729bc9f7e119fbec8bbe620eb710f289bee5bfb28fa123ef2ddf8b04"
+   }
+  ],
+  "longleaf.pem": [
+   {
+    "subject": {
+     "CN": "test.local"
+    },
+    "issuer": {
+     "C": "KZ",
+     "O": "certwatch test",
+     "CN": "certwatch Test Intermediate"
+    },
+    "serial": "48bace1a8ecac4aa2b124adedcf1edc5b5d73ee3",
+    "not_before": 1796319261,
+    "not_after": 1867599261,
+    "sig_alg": "sha256WithRSA",
+    "key_type": "RSA",
+    "key_bits": 2048,
+    "curve": null,
+    "san_dns": [
+     "test.local",
+     "*.test.local"
+    ],
+    "san_ip": [
+     "127.0.0.1"
+    ],
+    "is_ca": false,
+    "subject_raw": "3113301106035504030c0a746573742e6c6f63616c",
+    "issuer_raw": "310b3009060355040613024b5a31173015060355040a0c0e63657274776174636820746573743124302206035504030c1b636572747761746368205465737420496e7465726d656469617465",
+    "sha256": "e272e03b3f8d9f6230dc3f8c02cccd322978372481bb5d817d4785c170f85bc3"
+   }
+  ]
+ },
+ "analyze": [
+  {
+   "file": "chain.pem",
+   "now": 1796232861,
+   "host": null,
+   "label": "before",
+   "result": {
+    "status": "fail",
+    "days_left": 398,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "not-yet-valid",
+      "cert": 0,
+      "message": "The leaf (test.local) isn't valid until 2026-12-03."
+     },
+     {
+      "level": "fail",
+      "code": "not-yet-valid",
+      "cert": 1,
+      "message": "The intermediate (certwatch Test Intermediate) isn't valid until 2026-12-03."
+     }
+    ]
+   }
+  },
+  {
+   "file": "chain.pem",
+   "now": 1796232861,
+   "host": "test.local",
+   "label": "before",
+   "result": {
+    "status": "fail",
+    "days_left": 398,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "not-yet-valid",
+      "cert": 0,
+      "message": "The leaf (test.local) isn't valid until 2026-12-03."
+     },
+     {
+      "level": "fail",
+      "code": "not-yet-valid",
+      "cert": 1,
+      "message": "The intermediate (certwatch Test Intermediate) isn't valid until 2026-12-03."
+     }
+    ]
+   }
+  },
+  {
+   "file": "chain.pem",
+   "now": 1796232861,
+   "host": "www.test.local",
+   "label": "before",
+   "result": {
+    "status": "fail",
+    "days_left": 398,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "not-yet-valid",
+      "cert": 0,
+      "message": "The leaf (test.local) isn't valid until 2026-12-03."
+     },
+     {
+      "level": "fail",
+      "code": "not-yet-valid",
+      "cert": 1,
+      "message": "The intermediate (certwatch Test Intermediate) isn't valid until 2026-12-03."
+     }
+    ]
+   }
+  },
+  {
+   "file": "chain.pem",
+   "now": 1796232861,
+   "host": "a.b.test.local",
+   "label": "before",
+   "result": {
+    "status": "fail",
+    "days_left": 398,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "not-yet-valid",
+      "cert": 0,
+      "message": "The leaf (test.local) isn't valid until 2026-12-03."
+     },
+     {
+      "level": "fail",
+      "code": "not-yet-valid",
+      "cert": 1,
+      "message": "The intermediate (certwatch Test Intermediate) isn't valid until 2026-12-03."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for test.local, *.test.local, 127.0.0.1, not a.b.test.local."
+     }
+    ]
+   }
+  },
+  {
+   "file": "chain.pem",
+   "now": 1796232861,
+   "host": "127.0.0.1",
+   "label": "before",
+   "result": {
+    "status": "fail",
+    "days_left": 398,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "not-yet-valid",
+      "cert": 0,
+      "message": "The leaf (test.local) isn't valid until 2026-12-03."
+     },
+     {
+      "level": "fail",
+      "code": "not-yet-valid",
+      "cert": 1,
+      "message": "The intermediate (certwatch Test Intermediate) isn't valid until 2026-12-03."
+     }
+    ]
+   }
+  },
+  {
+   "file": "chain.pem",
+   "now": 1796232861,
+   "host": "nas.home",
+   "label": "before",
+   "result": {
+    "status": "fail",
+    "days_left": 398,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "not-yet-valid",
+      "cert": 0,
+      "message": "The leaf (test.local) isn't valid until 2026-12-03."
+     },
+     {
+      "level": "fail",
+      "code": "not-yet-valid",
+      "cert": 1,
+      "message": "The intermediate (certwatch Test Intermediate) isn't valid until 2026-12-03."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for test.local, *.test.local, 127.0.0.1, not nas.home."
+     }
+    ]
+   }
+  },
+  {
+   "file": "chain.pem",
+   "now": 1796232861,
+   "host": "evil.com",
+   "label": "before",
+   "result": {
+    "status": "fail",
+    "days_left": 398,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "not-yet-valid",
+      "cert": 0,
+      "message": "The leaf (test.local) isn't valid until 2026-12-03."
+     },
+     {
+      "level": "fail",
+      "code": "not-yet-valid",
+      "cert": 1,
+      "message": "The intermediate (certwatch Test Intermediate) isn't valid until 2026-12-03."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for test.local, *.test.local, 127.0.0.1, not evil.com."
+     }
+    ]
+   }
+  },
+  {
+   "file": "chain.pem",
+   "now": 1797183261,
+   "host": null,
+   "label": "fresh",
+   "result": {
+    "status": "ok",
+    "days_left": 387,
+    "findings": []
+   }
+  },
+  {
+   "file": "chain.pem",
+   "now": 1797183261,
+   "host": "test.local",
+   "label": "fresh",
+   "result": {
+    "status": "ok",
+    "days_left": 387,
+    "findings": []
+   }
+  },
+  {
+   "file": "chain.pem",
+   "now": 1797183261,
+   "host": "www.test.local",
+   "label": "fresh",
+   "result": {
+    "status": "ok",
+    "days_left": 387,
+    "findings": []
+   }
+  },
+  {
+   "file": "chain.pem",
+   "now": 1797183261,
+   "host": "a.b.test.local",
+   "label": "fresh",
+   "result": {
+    "status": "fail",
+    "days_left": 387,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for test.local, *.test.local, 127.0.0.1, not a.b.test.local."
+     }
+    ]
+   }
+  },
+  {
+   "file": "chain.pem",
+   "now": 1797183261,
+   "host": "127.0.0.1",
+   "label": "fresh",
+   "result": {
+    "status": "ok",
+    "days_left": 387,
+    "findings": []
+   }
+  },
+  {
+   "file": "chain.pem",
+   "now": 1797183261,
+   "host": "nas.home",
+   "label": "fresh",
+   "result": {
+    "status": "fail",
+    "days_left": 387,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for test.local, *.test.local, 127.0.0.1, not nas.home."
+     }
+    ]
+   }
+  },
+  {
+   "file": "chain.pem",
+   "now": 1797183261,
+   "host": "evil.com",
+   "label": "fresh",
+   "result": {
+    "status": "fail",
+    "days_left": 387,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for test.local, *.test.local, 127.0.0.1, not evil.com."
+     }
+    ]
+   }
+  },
+  {
+   "file": "chain.pem",
+   "now": 1830188061,
+   "host": null,
+   "label": "soon",
+   "result": {
+    "status": "warn",
+    "days_left": 5,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "expiring",
+      "cert": 0,
+      "message": "The leaf (test.local) expires in 5 day(s), on 2028-01-04."
+     }
+    ]
+   }
+  },
+  {
+   "file": "chain.pem",
+   "now": 1830188061,
+   "host": "test.local",
+   "label": "soon",
+   "result": {
+    "status": "warn",
+    "days_left": 5,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "expiring",
+      "cert": 0,
+      "message": "The leaf (test.local) expires in 5 day(s), on 2028-01-04."
+     }
+    ]
+   }
+  },
+  {
+   "file": "chain.pem",
+   "now": 1830188061,
+   "host": "www.test.local",
+   "label": "soon",
+   "result": {
+    "status": "warn",
+    "days_left": 5,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "expiring",
+      "cert": 0,
+      "message": "The leaf (test.local) expires in 5 day(s), on 2028-01-04."
+     }
+    ]
+   }
+  },
+  {
+   "file": "chain.pem",
+   "now": 1830188061,
+   "host": "a.b.test.local",
+   "label": "soon",
+   "result": {
+    "status": "fail",
+    "days_left": 5,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "expiring",
+      "cert": 0,
+      "message": "The leaf (test.local) expires in 5 day(s), on 2028-01-04."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for test.local, *.test.local, 127.0.0.1, not a.b.test.local."
+     }
+    ]
+   }
+  },
+  {
+   "file": "chain.pem",
+   "now": 1830188061,
+   "host": "127.0.0.1",
+   "label": "soon",
+   "result": {
+    "status": "warn",
+    "days_left": 5,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "expiring",
+      "cert": 0,
+      "message": "The leaf (test.local) expires in 5 day(s), on 2028-01-04."
+     }
+    ]
+   }
+  },
+  {
+   "file": "chain.pem",
+   "now": 1830188061,
+   "host": "nas.home",
+   "label": "soon",
+   "result": {
+    "status": "fail",
+    "days_left": 5,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "expiring",
+      "cert": 0,
+      "message": "The leaf (test.local) expires in 5 day(s), on 2028-01-04."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for test.local, *.test.local, 127.0.0.1, not nas.home."
+     }
+    ]
+   }
+  },
+  {
+   "file": "chain.pem",
+   "now": 1830188061,
+   "host": "evil.com",
+   "label": "soon",
+   "result": {
+    "status": "fail",
+    "days_left": 5,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "expiring",
+      "cert": 0,
+      "message": "The leaf (test.local) expires in 5 day(s), on 2028-01-04."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for test.local, *.test.local, 127.0.0.1, not evil.com."
+     }
+    ]
+   }
+  },
+  {
+   "file": "chain.pem",
+   "now": 1830879261,
+   "host": null,
+   "label": "expired",
+   "result": {
+    "status": "fail",
+    "days_left": -3,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "expired",
+      "cert": 0,
+      "message": "The leaf (test.local) expired on 2028-01-04 (3 days ago)."
+     }
+    ]
+   }
+  },
+  {
+   "file": "chain.pem",
+   "now": 1830879261,
+   "host": "test.local",
+   "label": "expired",
+   "result": {
+    "status": "fail",
+    "days_left": -3,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "expired",
+      "cert": 0,
+      "message": "The leaf (test.local) expired on 2028-01-04 (3 days ago)."
+     }
+    ]
+   }
+  },
+  {
+   "file": "chain.pem",
+   "now": 1830879261,
+   "host": "www.test.local",
+   "label": "expired",
+   "result": {
+    "status": "fail",
+    "days_left": -3,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "expired",
+      "cert": 0,
+      "message": "The leaf (test.local) expired on 2028-01-04 (3 days ago)."
+     }
+    ]
+   }
+  },
+  {
+   "file": "chain.pem",
+   "now": 1830879261,
+   "host": "a.b.test.local",
+   "label": "expired",
+   "result": {
+    "status": "fail",
+    "days_left": -3,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "expired",
+      "cert": 0,
+      "message": "The leaf (test.local) expired on 2028-01-04 (3 days ago)."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for test.local, *.test.local, 127.0.0.1, not a.b.test.local."
+     }
+    ]
+   }
+  },
+  {
+   "file": "chain.pem",
+   "now": 1830879261,
+   "host": "127.0.0.1",
+   "label": "expired",
+   "result": {
+    "status": "fail",
+    "days_left": -3,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "expired",
+      "cert": 0,
+      "message": "The leaf (test.local) expired on 2028-01-04 (3 days ago)."
+     }
+    ]
+   }
+  },
+  {
+   "file": "chain.pem",
+   "now": 1830879261,
+   "host": "nas.home",
+   "label": "expired",
+   "result": {
+    "status": "fail",
+    "days_left": -3,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "expired",
+      "cert": 0,
+      "message": "The leaf (test.local) expired on 2028-01-04 (3 days ago)."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for test.local, *.test.local, 127.0.0.1, not nas.home."
+     }
+    ]
+   }
+  },
+  {
+   "file": "chain.pem",
+   "now": 1830879261,
+   "host": "evil.com",
+   "label": "expired",
+   "result": {
+    "status": "fail",
+    "days_left": -3,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "expired",
+      "cert": 0,
+      "message": "The leaf (test.local) expired on 2028-01-04 (3 days ago)."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for test.local, *.test.local, 127.0.0.1, not evil.com."
+     }
+    ]
+   }
+  },
+  {
+   "file": "leaf.pem",
+   "now": 1796232861,
+   "host": null,
+   "label": "before",
+   "result": {
+    "status": "fail",
+    "days_left": 398,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "not-yet-valid",
+      "cert": 0,
+      "message": "The leaf (test.local) isn't valid until 2026-12-03."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "leaf.pem",
+   "now": 1796232861,
+   "host": "test.local",
+   "label": "before",
+   "result": {
+    "status": "fail",
+    "days_left": 398,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "not-yet-valid",
+      "cert": 0,
+      "message": "The leaf (test.local) isn't valid until 2026-12-03."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "leaf.pem",
+   "now": 1796232861,
+   "host": "www.test.local",
+   "label": "before",
+   "result": {
+    "status": "fail",
+    "days_left": 398,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "not-yet-valid",
+      "cert": 0,
+      "message": "The leaf (test.local) isn't valid until 2026-12-03."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "leaf.pem",
+   "now": 1796232861,
+   "host": "a.b.test.local",
+   "label": "before",
+   "result": {
+    "status": "fail",
+    "days_left": 398,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "not-yet-valid",
+      "cert": 0,
+      "message": "The leaf (test.local) isn't valid until 2026-12-03."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for test.local, *.test.local, 127.0.0.1, not a.b.test.local."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "leaf.pem",
+   "now": 1796232861,
+   "host": "127.0.0.1",
+   "label": "before",
+   "result": {
+    "status": "fail",
+    "days_left": 398,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "not-yet-valid",
+      "cert": 0,
+      "message": "The leaf (test.local) isn't valid until 2026-12-03."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "leaf.pem",
+   "now": 1796232861,
+   "host": "nas.home",
+   "label": "before",
+   "result": {
+    "status": "fail",
+    "days_left": 398,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "not-yet-valid",
+      "cert": 0,
+      "message": "The leaf (test.local) isn't valid until 2026-12-03."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for test.local, *.test.local, 127.0.0.1, not nas.home."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "leaf.pem",
+   "now": 1796232861,
+   "host": "evil.com",
+   "label": "before",
+   "result": {
+    "status": "fail",
+    "days_left": 398,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "not-yet-valid",
+      "cert": 0,
+      "message": "The leaf (test.local) isn't valid until 2026-12-03."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for test.local, *.test.local, 127.0.0.1, not evil.com."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "leaf.pem",
+   "now": 1797183261,
+   "host": null,
+   "label": "fresh",
+   "result": {
+    "status": "warn",
+    "days_left": 387,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "leaf.pem",
+   "now": 1797183261,
+   "host": "test.local",
+   "label": "fresh",
+   "result": {
+    "status": "warn",
+    "days_left": 387,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "leaf.pem",
+   "now": 1797183261,
+   "host": "www.test.local",
+   "label": "fresh",
+   "result": {
+    "status": "warn",
+    "days_left": 387,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "leaf.pem",
+   "now": 1797183261,
+   "host": "a.b.test.local",
+   "label": "fresh",
+   "result": {
+    "status": "fail",
+    "days_left": 387,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for test.local, *.test.local, 127.0.0.1, not a.b.test.local."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "leaf.pem",
+   "now": 1797183261,
+   "host": "127.0.0.1",
+   "label": "fresh",
+   "result": {
+    "status": "warn",
+    "days_left": 387,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "leaf.pem",
+   "now": 1797183261,
+   "host": "nas.home",
+   "label": "fresh",
+   "result": {
+    "status": "fail",
+    "days_left": 387,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for test.local, *.test.local, 127.0.0.1, not nas.home."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "leaf.pem",
+   "now": 1797183261,
+   "host": "evil.com",
+   "label": "fresh",
+   "result": {
+    "status": "fail",
+    "days_left": 387,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for test.local, *.test.local, 127.0.0.1, not evil.com."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "leaf.pem",
+   "now": 1830188061,
+   "host": null,
+   "label": "soon",
+   "result": {
+    "status": "warn",
+    "days_left": 5,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "expiring",
+      "cert": 0,
+      "message": "The leaf (test.local) expires in 5 day(s), on 2028-01-04."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "leaf.pem",
+   "now": 1830188061,
+   "host": "test.local",
+   "label": "soon",
+   "result": {
+    "status": "warn",
+    "days_left": 5,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "expiring",
+      "cert": 0,
+      "message": "The leaf (test.local) expires in 5 day(s), on 2028-01-04."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "leaf.pem",
+   "now": 1830188061,
+   "host": "www.test.local",
+   "label": "soon",
+   "result": {
+    "status": "warn",
+    "days_left": 5,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "expiring",
+      "cert": 0,
+      "message": "The leaf (test.local) expires in 5 day(s), on 2028-01-04."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "leaf.pem",
+   "now": 1830188061,
+   "host": "a.b.test.local",
+   "label": "soon",
+   "result": {
+    "status": "fail",
+    "days_left": 5,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "expiring",
+      "cert": 0,
+      "message": "The leaf (test.local) expires in 5 day(s), on 2028-01-04."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for test.local, *.test.local, 127.0.0.1, not a.b.test.local."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "leaf.pem",
+   "now": 1830188061,
+   "host": "127.0.0.1",
+   "label": "soon",
+   "result": {
+    "status": "warn",
+    "days_left": 5,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "expiring",
+      "cert": 0,
+      "message": "The leaf (test.local) expires in 5 day(s), on 2028-01-04."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "leaf.pem",
+   "now": 1830188061,
+   "host": "nas.home",
+   "label": "soon",
+   "result": {
+    "status": "fail",
+    "days_left": 5,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "expiring",
+      "cert": 0,
+      "message": "The leaf (test.local) expires in 5 day(s), on 2028-01-04."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for test.local, *.test.local, 127.0.0.1, not nas.home."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "leaf.pem",
+   "now": 1830188061,
+   "host": "evil.com",
+   "label": "soon",
+   "result": {
+    "status": "fail",
+    "days_left": 5,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "expiring",
+      "cert": 0,
+      "message": "The leaf (test.local) expires in 5 day(s), on 2028-01-04."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for test.local, *.test.local, 127.0.0.1, not evil.com."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "leaf.pem",
+   "now": 1830879261,
+   "host": null,
+   "label": "expired",
+   "result": {
+    "status": "fail",
+    "days_left": -3,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "expired",
+      "cert": 0,
+      "message": "The leaf (test.local) expired on 2028-01-04 (3 days ago)."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "leaf.pem",
+   "now": 1830879261,
+   "host": "test.local",
+   "label": "expired",
+   "result": {
+    "status": "fail",
+    "days_left": -3,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "expired",
+      "cert": 0,
+      "message": "The leaf (test.local) expired on 2028-01-04 (3 days ago)."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "leaf.pem",
+   "now": 1830879261,
+   "host": "www.test.local",
+   "label": "expired",
+   "result": {
+    "status": "fail",
+    "days_left": -3,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "expired",
+      "cert": 0,
+      "message": "The leaf (test.local) expired on 2028-01-04 (3 days ago)."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "leaf.pem",
+   "now": 1830879261,
+   "host": "a.b.test.local",
+   "label": "expired",
+   "result": {
+    "status": "fail",
+    "days_left": -3,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "expired",
+      "cert": 0,
+      "message": "The leaf (test.local) expired on 2028-01-04 (3 days ago)."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for test.local, *.test.local, 127.0.0.1, not a.b.test.local."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "leaf.pem",
+   "now": 1830879261,
+   "host": "127.0.0.1",
+   "label": "expired",
+   "result": {
+    "status": "fail",
+    "days_left": -3,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "expired",
+      "cert": 0,
+      "message": "The leaf (test.local) expired on 2028-01-04 (3 days ago)."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "leaf.pem",
+   "now": 1830879261,
+   "host": "nas.home",
+   "label": "expired",
+   "result": {
+    "status": "fail",
+    "days_left": -3,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "expired",
+      "cert": 0,
+      "message": "The leaf (test.local) expired on 2028-01-04 (3 days ago)."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for test.local, *.test.local, 127.0.0.1, not nas.home."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "leaf.pem",
+   "now": 1830879261,
+   "host": "evil.com",
+   "label": "expired",
+   "result": {
+    "status": "fail",
+    "days_left": -3,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "expired",
+      "cert": 0,
+      "message": "The leaf (test.local) expired on 2028-01-04 (3 days ago)."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for test.local, *.test.local, 127.0.0.1, not evil.com."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "intermediate.pem",
+   "now": 1796232861,
+   "host": null,
+   "label": "before",
+   "result": {
+    "status": "fail",
+    "days_left": 1826,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "not-yet-valid",
+      "cert": 0,
+      "message": "The leaf (certwatch Test Intermediate) isn't valid until 2026-12-03."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "intermediate.pem",
+   "now": 1796232861,
+   "host": "test.local",
+   "label": "before",
+   "result": {
+    "status": "fail",
+    "days_left": 1826,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "not-yet-valid",
+      "cert": 0,
+      "message": "The leaf (certwatch Test Intermediate) isn't valid until 2026-12-03."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for certwatch Test Intermediate, not test.local."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "intermediate.pem",
+   "now": 1796232861,
+   "host": "www.test.local",
+   "label": "before",
+   "result": {
+    "status": "fail",
+    "days_left": 1826,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "not-yet-valid",
+      "cert": 0,
+      "message": "The leaf (certwatch Test Intermediate) isn't valid until 2026-12-03."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for certwatch Test Intermediate, not www.test.local."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "intermediate.pem",
+   "now": 1796232861,
+   "host": "a.b.test.local",
+   "label": "before",
+   "result": {
+    "status": "fail",
+    "days_left": 1826,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "not-yet-valid",
+      "cert": 0,
+      "message": "The leaf (certwatch Test Intermediate) isn't valid until 2026-12-03."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for certwatch Test Intermediate, not a.b.test.local."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "intermediate.pem",
+   "now": 1796232861,
+   "host": "127.0.0.1",
+   "label": "before",
+   "result": {
+    "status": "fail",
+    "days_left": 1826,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "not-yet-valid",
+      "cert": 0,
+      "message": "The leaf (certwatch Test Intermediate) isn't valid until 2026-12-03."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for certwatch Test Intermediate, not 127.0.0.1."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "intermediate.pem",
+   "now": 1796232861,
+   "host": "nas.home",
+   "label": "before",
+   "result": {
+    "status": "fail",
+    "days_left": 1826,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "not-yet-valid",
+      "cert": 0,
+      "message": "The leaf (certwatch Test Intermediate) isn't valid until 2026-12-03."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for certwatch Test Intermediate, not nas.home."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "intermediate.pem",
+   "now": 1796232861,
+   "host": "evil.com",
+   "label": "before",
+   "result": {
+    "status": "fail",
+    "days_left": 1826,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "not-yet-valid",
+      "cert": 0,
+      "message": "The leaf (certwatch Test Intermediate) isn't valid until 2026-12-03."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for certwatch Test Intermediate, not evil.com."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "intermediate.pem",
+   "now": 1797183261,
+   "host": null,
+   "label": "fresh",
+   "result": {
+    "status": "warn",
+    "days_left": 1815,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "intermediate.pem",
+   "now": 1797183261,
+   "host": "test.local",
+   "label": "fresh",
+   "result": {
+    "status": "fail",
+    "days_left": 1815,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for certwatch Test Intermediate, not test.local."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "intermediate.pem",
+   "now": 1797183261,
+   "host": "www.test.local",
+   "label": "fresh",
+   "result": {
+    "status": "fail",
+    "days_left": 1815,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for certwatch Test Intermediate, not www.test.local."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "intermediate.pem",
+   "now": 1797183261,
+   "host": "a.b.test.local",
+   "label": "fresh",
+   "result": {
+    "status": "fail",
+    "days_left": 1815,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for certwatch Test Intermediate, not a.b.test.local."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "intermediate.pem",
+   "now": 1797183261,
+   "host": "127.0.0.1",
+   "label": "fresh",
+   "result": {
+    "status": "fail",
+    "days_left": 1815,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for certwatch Test Intermediate, not 127.0.0.1."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "intermediate.pem",
+   "now": 1797183261,
+   "host": "nas.home",
+   "label": "fresh",
+   "result": {
+    "status": "fail",
+    "days_left": 1815,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for certwatch Test Intermediate, not nas.home."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "intermediate.pem",
+   "now": 1797183261,
+   "host": "evil.com",
+   "label": "fresh",
+   "result": {
+    "status": "fail",
+    "days_left": 1815,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for certwatch Test Intermediate, not evil.com."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "intermediate.pem",
+   "now": 1953567261,
+   "host": null,
+   "label": "soon",
+   "result": {
+    "status": "warn",
+    "days_left": 5,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "expiring",
+      "cert": 0,
+      "message": "The leaf (certwatch Test Intermediate) expires in 5 day(s), on 2031-12-02."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "intermediate.pem",
+   "now": 1953567261,
+   "host": "test.local",
+   "label": "soon",
+   "result": {
+    "status": "fail",
+    "days_left": 5,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "expiring",
+      "cert": 0,
+      "message": "The leaf (certwatch Test Intermediate) expires in 5 day(s), on 2031-12-02."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for certwatch Test Intermediate, not test.local."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "intermediate.pem",
+   "now": 1953567261,
+   "host": "www.test.local",
+   "label": "soon",
+   "result": {
+    "status": "fail",
+    "days_left": 5,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "expiring",
+      "cert": 0,
+      "message": "The leaf (certwatch Test Intermediate) expires in 5 day(s), on 2031-12-02."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for certwatch Test Intermediate, not www.test.local."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "intermediate.pem",
+   "now": 1953567261,
+   "host": "a.b.test.local",
+   "label": "soon",
+   "result": {
+    "status": "fail",
+    "days_left": 5,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "expiring",
+      "cert": 0,
+      "message": "The leaf (certwatch Test Intermediate) expires in 5 day(s), on 2031-12-02."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for certwatch Test Intermediate, not a.b.test.local."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "intermediate.pem",
+   "now": 1953567261,
+   "host": "127.0.0.1",
+   "label": "soon",
+   "result": {
+    "status": "fail",
+    "days_left": 5,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "expiring",
+      "cert": 0,
+      "message": "The leaf (certwatch Test Intermediate) expires in 5 day(s), on 2031-12-02."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for certwatch Test Intermediate, not 127.0.0.1."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "intermediate.pem",
+   "now": 1953567261,
+   "host": "nas.home",
+   "label": "soon",
+   "result": {
+    "status": "fail",
+    "days_left": 5,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "expiring",
+      "cert": 0,
+      "message": "The leaf (certwatch Test Intermediate) expires in 5 day(s), on 2031-12-02."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for certwatch Test Intermediate, not nas.home."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "intermediate.pem",
+   "now": 1953567261,
+   "host": "evil.com",
+   "label": "soon",
+   "result": {
+    "status": "fail",
+    "days_left": 5,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "expiring",
+      "cert": 0,
+      "message": "The leaf (certwatch Test Intermediate) expires in 5 day(s), on 2031-12-02."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for certwatch Test Intermediate, not evil.com."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "intermediate.pem",
+   "now": 1954258461,
+   "host": null,
+   "label": "expired",
+   "result": {
+    "status": "fail",
+    "days_left": -3,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "expired",
+      "cert": 0,
+      "message": "The leaf (certwatch Test Intermediate) expired on 2031-12-02 (3 days ago)."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "intermediate.pem",
+   "now": 1954258461,
+   "host": "test.local",
+   "label": "expired",
+   "result": {
+    "status": "fail",
+    "days_left": -3,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "expired",
+      "cert": 0,
+      "message": "The leaf (certwatch Test Intermediate) expired on 2031-12-02 (3 days ago)."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for certwatch Test Intermediate, not test.local."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "intermediate.pem",
+   "now": 1954258461,
+   "host": "www.test.local",
+   "label": "expired",
+   "result": {
+    "status": "fail",
+    "days_left": -3,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "expired",
+      "cert": 0,
+      "message": "The leaf (certwatch Test Intermediate) expired on 2031-12-02 (3 days ago)."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for certwatch Test Intermediate, not www.test.local."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "intermediate.pem",
+   "now": 1954258461,
+   "host": "a.b.test.local",
+   "label": "expired",
+   "result": {
+    "status": "fail",
+    "days_left": -3,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "expired",
+      "cert": 0,
+      "message": "The leaf (certwatch Test Intermediate) expired on 2031-12-02 (3 days ago)."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for certwatch Test Intermediate, not a.b.test.local."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "intermediate.pem",
+   "now": 1954258461,
+   "host": "127.0.0.1",
+   "label": "expired",
+   "result": {
+    "status": "fail",
+    "days_left": -3,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "expired",
+      "cert": 0,
+      "message": "The leaf (certwatch Test Intermediate) expired on 2031-12-02 (3 days ago)."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for certwatch Test Intermediate, not 127.0.0.1."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "intermediate.pem",
+   "now": 1954258461,
+   "host": "nas.home",
+   "label": "expired",
+   "result": {
+    "status": "fail",
+    "days_left": -3,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "expired",
+      "cert": 0,
+      "message": "The leaf (certwatch Test Intermediate) expired on 2031-12-02 (3 days ago)."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for certwatch Test Intermediate, not nas.home."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "intermediate.pem",
+   "now": 1954258461,
+   "host": "evil.com",
+   "label": "expired",
+   "result": {
+    "status": "fail",
+    "days_left": -3,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "expired",
+      "cert": 0,
+      "message": "The leaf (certwatch Test Intermediate) expired on 2031-12-02 (3 days ago)."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for certwatch Test Intermediate, not evil.com."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "root.pem",
+   "now": 1796232861,
+   "host": null,
+   "label": "before",
+   "result": {
+    "status": "fail",
+    "days_left": 3651,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "not-yet-valid",
+      "cert": 0,
+      "message": "The leaf (certwatch Test Root) isn't valid until 2026-12-03."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "root.pem",
+   "now": 1796232861,
+   "host": "test.local",
+   "label": "before",
+   "result": {
+    "status": "fail",
+    "days_left": 3651,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "not-yet-valid",
+      "cert": 0,
+      "message": "The leaf (certwatch Test Root) isn't valid until 2026-12-03."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for certwatch Test Root, not test.local."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "root.pem",
+   "now": 1796232861,
+   "host": "www.test.local",
+   "label": "before",
+   "result": {
+    "status": "fail",
+    "days_left": 3651,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "not-yet-valid",
+      "cert": 0,
+      "message": "The leaf (certwatch Test Root) isn't valid until 2026-12-03."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for certwatch Test Root, not www.test.local."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "root.pem",
+   "now": 1796232861,
+   "host": "a.b.test.local",
+   "label": "before",
+   "result": {
+    "status": "fail",
+    "days_left": 3651,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "not-yet-valid",
+      "cert": 0,
+      "message": "The leaf (certwatch Test Root) isn't valid until 2026-12-03."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for certwatch Test Root, not a.b.test.local."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "root.pem",
+   "now": 1796232861,
+   "host": "127.0.0.1",
+   "label": "before",
+   "result": {
+    "status": "fail",
+    "days_left": 3651,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "not-yet-valid",
+      "cert": 0,
+      "message": "The leaf (certwatch Test Root) isn't valid until 2026-12-03."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for certwatch Test Root, not 127.0.0.1."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "root.pem",
+   "now": 1796232861,
+   "host": "nas.home",
+   "label": "before",
+   "result": {
+    "status": "fail",
+    "days_left": 3651,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "not-yet-valid",
+      "cert": 0,
+      "message": "The leaf (certwatch Test Root) isn't valid until 2026-12-03."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for certwatch Test Root, not nas.home."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "root.pem",
+   "now": 1796232861,
+   "host": "evil.com",
+   "label": "before",
+   "result": {
+    "status": "fail",
+    "days_left": 3651,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "not-yet-valid",
+      "cert": 0,
+      "message": "The leaf (certwatch Test Root) isn't valid until 2026-12-03."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for certwatch Test Root, not evil.com."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "root.pem",
+   "now": 1797183261,
+   "host": null,
+   "label": "fresh",
+   "result": {
+    "status": "fail",
+    "days_left": 3640,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "root.pem",
+   "now": 1797183261,
+   "host": "test.local",
+   "label": "fresh",
+   "result": {
+    "status": "fail",
+    "days_left": 3640,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for certwatch Test Root, not test.local."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "root.pem",
+   "now": 1797183261,
+   "host": "www.test.local",
+   "label": "fresh",
+   "result": {
+    "status": "fail",
+    "days_left": 3640,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for certwatch Test Root, not www.test.local."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "root.pem",
+   "now": 1797183261,
+   "host": "a.b.test.local",
+   "label": "fresh",
+   "result": {
+    "status": "fail",
+    "days_left": 3640,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for certwatch Test Root, not a.b.test.local."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "root.pem",
+   "now": 1797183261,
+   "host": "127.0.0.1",
+   "label": "fresh",
+   "result": {
+    "status": "fail",
+    "days_left": 3640,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for certwatch Test Root, not 127.0.0.1."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "root.pem",
+   "now": 1797183261,
+   "host": "nas.home",
+   "label": "fresh",
+   "result": {
+    "status": "fail",
+    "days_left": 3640,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for certwatch Test Root, not nas.home."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "root.pem",
+   "now": 1797183261,
+   "host": "evil.com",
+   "label": "fresh",
+   "result": {
+    "status": "fail",
+    "days_left": 3640,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for certwatch Test Root, not evil.com."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "root.pem",
+   "now": 2111247261,
+   "host": null,
+   "label": "soon",
+   "result": {
+    "status": "fail",
+    "days_left": 5,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "expiring",
+      "cert": 0,
+      "message": "The leaf (certwatch Test Root) expires in 5 day(s), on 2036-11-30."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "root.pem",
+   "now": 2111247261,
+   "host": "test.local",
+   "label": "soon",
+   "result": {
+    "status": "fail",
+    "days_left": 5,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "expiring",
+      "cert": 0,
+      "message": "The leaf (certwatch Test Root) expires in 5 day(s), on 2036-11-30."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for certwatch Test Root, not test.local."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "root.pem",
+   "now": 2111247261,
+   "host": "www.test.local",
+   "label": "soon",
+   "result": {
+    "status": "fail",
+    "days_left": 5,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "expiring",
+      "cert": 0,
+      "message": "The leaf (certwatch Test Root) expires in 5 day(s), on 2036-11-30."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for certwatch Test Root, not www.test.local."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "root.pem",
+   "now": 2111247261,
+   "host": "a.b.test.local",
+   "label": "soon",
+   "result": {
+    "status": "fail",
+    "days_left": 5,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "expiring",
+      "cert": 0,
+      "message": "The leaf (certwatch Test Root) expires in 5 day(s), on 2036-11-30."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for certwatch Test Root, not a.b.test.local."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "root.pem",
+   "now": 2111247261,
+   "host": "127.0.0.1",
+   "label": "soon",
+   "result": {
+    "status": "fail",
+    "days_left": 5,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "expiring",
+      "cert": 0,
+      "message": "The leaf (certwatch Test Root) expires in 5 day(s), on 2036-11-30."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for certwatch Test Root, not 127.0.0.1."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "root.pem",
+   "now": 2111247261,
+   "host": "nas.home",
+   "label": "soon",
+   "result": {
+    "status": "fail",
+    "days_left": 5,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "expiring",
+      "cert": 0,
+      "message": "The leaf (certwatch Test Root) expires in 5 day(s), on 2036-11-30."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for certwatch Test Root, not nas.home."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "root.pem",
+   "now": 2111247261,
+   "host": "evil.com",
+   "label": "soon",
+   "result": {
+    "status": "fail",
+    "days_left": 5,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "expiring",
+      "cert": 0,
+      "message": "The leaf (certwatch Test Root) expires in 5 day(s), on 2036-11-30."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for certwatch Test Root, not evil.com."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "root.pem",
+   "now": 2111938461,
+   "host": null,
+   "label": "expired",
+   "result": {
+    "status": "fail",
+    "days_left": -3,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "expired",
+      "cert": 0,
+      "message": "The leaf (certwatch Test Root) expired on 2036-11-30 (3 days ago)."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "root.pem",
+   "now": 2111938461,
+   "host": "test.local",
+   "label": "expired",
+   "result": {
+    "status": "fail",
+    "days_left": -3,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "expired",
+      "cert": 0,
+      "message": "The leaf (certwatch Test Root) expired on 2036-11-30 (3 days ago)."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for certwatch Test Root, not test.local."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "root.pem",
+   "now": 2111938461,
+   "host": "www.test.local",
+   "label": "expired",
+   "result": {
+    "status": "fail",
+    "days_left": -3,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "expired",
+      "cert": 0,
+      "message": "The leaf (certwatch Test Root) expired on 2036-11-30 (3 days ago)."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for certwatch Test Root, not www.test.local."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "root.pem",
+   "now": 2111938461,
+   "host": "a.b.test.local",
+   "label": "expired",
+   "result": {
+    "status": "fail",
+    "days_left": -3,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "expired",
+      "cert": 0,
+      "message": "The leaf (certwatch Test Root) expired on 2036-11-30 (3 days ago)."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for certwatch Test Root, not a.b.test.local."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "root.pem",
+   "now": 2111938461,
+   "host": "127.0.0.1",
+   "label": "expired",
+   "result": {
+    "status": "fail",
+    "days_left": -3,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "expired",
+      "cert": 0,
+      "message": "The leaf (certwatch Test Root) expired on 2036-11-30 (3 days ago)."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for certwatch Test Root, not 127.0.0.1."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "root.pem",
+   "now": 2111938461,
+   "host": "nas.home",
+   "label": "expired",
+   "result": {
+    "status": "fail",
+    "days_left": -3,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "expired",
+      "cert": 0,
+      "message": "The leaf (certwatch Test Root) expired on 2036-11-30 (3 days ago)."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for certwatch Test Root, not nas.home."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "root.pem",
+   "now": 2111938461,
+   "host": "evil.com",
+   "label": "expired",
+   "result": {
+    "status": "fail",
+    "days_left": -3,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "expired",
+      "cert": 0,
+      "message": "The leaf (certwatch Test Root) expired on 2036-11-30 (3 days ago)."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for certwatch Test Root, not evil.com."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "weak.pem",
+   "now": 1796232861,
+   "host": null,
+   "label": "before",
+   "result": {
+    "status": "fail",
+    "days_left": 91,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "not-yet-valid",
+      "cert": 0,
+      "message": "The leaf (weak.test.local) isn't valid until 2026-12-03."
+     },
+     {
+      "level": "fail",
+      "code": "weak-key",
+      "cert": 0,
+      "message": "The leaf (weak.test.local) uses a 1024-bit RSA key; 2048 is the minimum."
+     },
+     {
+      "level": "fail",
+      "code": "weak-signature",
+      "cert": 0,
+      "message": "The leaf (weak.test.local) is signed with sha1WithRSA; SHA-1/MD5 signatures can be forged and browsers reject them."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "weak.pem",
+   "now": 1796232861,
+   "host": "test.local",
+   "label": "before",
+   "result": {
+    "status": "fail",
+    "days_left": 91,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "not-yet-valid",
+      "cert": 0,
+      "message": "The leaf (weak.test.local) isn't valid until 2026-12-03."
+     },
+     {
+      "level": "fail",
+      "code": "weak-key",
+      "cert": 0,
+      "message": "The leaf (weak.test.local) uses a 1024-bit RSA key; 2048 is the minimum."
+     },
+     {
+      "level": "fail",
+      "code": "weak-signature",
+      "cert": 0,
+      "message": "The leaf (weak.test.local) is signed with sha1WithRSA; SHA-1/MD5 signatures can be forged and browsers reject them."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for weak.test.local, not test.local."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "weak.pem",
+   "now": 1796232861,
+   "host": "www.test.local",
+   "label": "before",
+   "result": {
+    "status": "fail",
+    "days_left": 91,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "not-yet-valid",
+      "cert": 0,
+      "message": "The leaf (weak.test.local) isn't valid until 2026-12-03."
+     },
+     {
+      "level": "fail",
+      "code": "weak-key",
+      "cert": 0,
+      "message": "The leaf (weak.test.local) uses a 1024-bit RSA key; 2048 is the minimum."
+     },
+     {
+      "level": "fail",
+      "code": "weak-signature",
+      "cert": 0,
+      "message": "The leaf (weak.test.local) is signed with sha1WithRSA; SHA-1/MD5 signatures can be forged and browsers reject them."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for weak.test.local, not www.test.local."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "weak.pem",
+   "now": 1796232861,
+   "host": "a.b.test.local",
+   "label": "before",
+   "result": {
+    "status": "fail",
+    "days_left": 91,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "not-yet-valid",
+      "cert": 0,
+      "message": "The leaf (weak.test.local) isn't valid until 2026-12-03."
+     },
+     {
+      "level": "fail",
+      "code": "weak-key",
+      "cert": 0,
+      "message": "The leaf (weak.test.local) uses a 1024-bit RSA key; 2048 is the minimum."
+     },
+     {
+      "level": "fail",
+      "code": "weak-signature",
+      "cert": 0,
+      "message": "The leaf (weak.test.local) is signed with sha1WithRSA; SHA-1/MD5 signatures can be forged and browsers reject them."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for weak.test.local, not a.b.test.local."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "weak.pem",
+   "now": 1796232861,
+   "host": "127.0.0.1",
+   "label": "before",
+   "result": {
+    "status": "fail",
+    "days_left": 91,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "not-yet-valid",
+      "cert": 0,
+      "message": "The leaf (weak.test.local) isn't valid until 2026-12-03."
+     },
+     {
+      "level": "fail",
+      "code": "weak-key",
+      "cert": 0,
+      "message": "The leaf (weak.test.local) uses a 1024-bit RSA key; 2048 is the minimum."
+     },
+     {
+      "level": "fail",
+      "code": "weak-signature",
+      "cert": 0,
+      "message": "The leaf (weak.test.local) is signed with sha1WithRSA; SHA-1/MD5 signatures can be forged and browsers reject them."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for weak.test.local, not 127.0.0.1."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "weak.pem",
+   "now": 1796232861,
+   "host": "nas.home",
+   "label": "before",
+   "result": {
+    "status": "fail",
+    "days_left": 91,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "not-yet-valid",
+      "cert": 0,
+      "message": "The leaf (weak.test.local) isn't valid until 2026-12-03."
+     },
+     {
+      "level": "fail",
+      "code": "weak-key",
+      "cert": 0,
+      "message": "The leaf (weak.test.local) uses a 1024-bit RSA key; 2048 is the minimum."
+     },
+     {
+      "level": "fail",
+      "code": "weak-signature",
+      "cert": 0,
+      "message": "The leaf (weak.test.local) is signed with sha1WithRSA; SHA-1/MD5 signatures can be forged and browsers reject them."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for weak.test.local, not nas.home."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "weak.pem",
+   "now": 1796232861,
+   "host": "evil.com",
+   "label": "before",
+   "result": {
+    "status": "fail",
+    "days_left": 91,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "not-yet-valid",
+      "cert": 0,
+      "message": "The leaf (weak.test.local) isn't valid until 2026-12-03."
+     },
+     {
+      "level": "fail",
+      "code": "weak-key",
+      "cert": 0,
+      "message": "The leaf (weak.test.local) uses a 1024-bit RSA key; 2048 is the minimum."
+     },
+     {
+      "level": "fail",
+      "code": "weak-signature",
+      "cert": 0,
+      "message": "The leaf (weak.test.local) is signed with sha1WithRSA; SHA-1/MD5 signatures can be forged and browsers reject them."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for weak.test.local, not evil.com."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "weak.pem",
+   "now": 1797183261,
+   "host": null,
+   "label": "fresh",
+   "result": {
+    "status": "fail",
+    "days_left": 80,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "weak-key",
+      "cert": 0,
+      "message": "The leaf (weak.test.local) uses a 1024-bit RSA key; 2048 is the minimum."
+     },
+     {
+      "level": "fail",
+      "code": "weak-signature",
+      "cert": 0,
+      "message": "The leaf (weak.test.local) is signed with sha1WithRSA; SHA-1/MD5 signatures can be forged and browsers reject them."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "weak.pem",
+   "now": 1797183261,
+   "host": "test.local",
+   "label": "fresh",
+   "result": {
+    "status": "fail",
+    "days_left": 80,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "weak-key",
+      "cert": 0,
+      "message": "The leaf (weak.test.local) uses a 1024-bit RSA key; 2048 is the minimum."
+     },
+     {
+      "level": "fail",
+      "code": "weak-signature",
+      "cert": 0,
+      "message": "The leaf (weak.test.local) is signed with sha1WithRSA; SHA-1/MD5 signatures can be forged and browsers reject them."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for weak.test.local, not test.local."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "weak.pem",
+   "now": 1797183261,
+   "host": "www.test.local",
+   "label": "fresh",
+   "result": {
+    "status": "fail",
+    "days_left": 80,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "weak-key",
+      "cert": 0,
+      "message": "The leaf (weak.test.local) uses a 1024-bit RSA key; 2048 is the minimum."
+     },
+     {
+      "level": "fail",
+      "code": "weak-signature",
+      "cert": 0,
+      "message": "The leaf (weak.test.local) is signed with sha1WithRSA; SHA-1/MD5 signatures can be forged and browsers reject them."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for weak.test.local, not www.test.local."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "weak.pem",
+   "now": 1797183261,
+   "host": "a.b.test.local",
+   "label": "fresh",
+   "result": {
+    "status": "fail",
+    "days_left": 80,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "weak-key",
+      "cert": 0,
+      "message": "The leaf (weak.test.local) uses a 1024-bit RSA key; 2048 is the minimum."
+     },
+     {
+      "level": "fail",
+      "code": "weak-signature",
+      "cert": 0,
+      "message": "The leaf (weak.test.local) is signed with sha1WithRSA; SHA-1/MD5 signatures can be forged and browsers reject them."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for weak.test.local, not a.b.test.local."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "weak.pem",
+   "now": 1797183261,
+   "host": "127.0.0.1",
+   "label": "fresh",
+   "result": {
+    "status": "fail",
+    "days_left": 80,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "weak-key",
+      "cert": 0,
+      "message": "The leaf (weak.test.local) uses a 1024-bit RSA key; 2048 is the minimum."
+     },
+     {
+      "level": "fail",
+      "code": "weak-signature",
+      "cert": 0,
+      "message": "The leaf (weak.test.local) is signed with sha1WithRSA; SHA-1/MD5 signatures can be forged and browsers reject them."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for weak.test.local, not 127.0.0.1."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "weak.pem",
+   "now": 1797183261,
+   "host": "nas.home",
+   "label": "fresh",
+   "result": {
+    "status": "fail",
+    "days_left": 80,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "weak-key",
+      "cert": 0,
+      "message": "The leaf (weak.test.local) uses a 1024-bit RSA key; 2048 is the minimum."
+     },
+     {
+      "level": "fail",
+      "code": "weak-signature",
+      "cert": 0,
+      "message": "The leaf (weak.test.local) is signed with sha1WithRSA; SHA-1/MD5 signatures can be forged and browsers reject them."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for weak.test.local, not nas.home."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "weak.pem",
+   "now": 1797183261,
+   "host": "evil.com",
+   "label": "fresh",
+   "result": {
+    "status": "fail",
+    "days_left": 80,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "weak-key",
+      "cert": 0,
+      "message": "The leaf (weak.test.local) uses a 1024-bit RSA key; 2048 is the minimum."
+     },
+     {
+      "level": "fail",
+      "code": "weak-signature",
+      "cert": 0,
+      "message": "The leaf (weak.test.local) is signed with sha1WithRSA; SHA-1/MD5 signatures can be forged and browsers reject them."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for weak.test.local, not evil.com."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "weak.pem",
+   "now": 1803663261,
+   "host": null,
+   "label": "soon",
+   "result": {
+    "status": "fail",
+    "days_left": 5,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "expiring",
+      "cert": 0,
+      "message": "The leaf (weak.test.local) expires in 5 day(s), on 2027-03-03."
+     },
+     {
+      "level": "fail",
+      "code": "weak-key",
+      "cert": 0,
+      "message": "The leaf (weak.test.local) uses a 1024-bit RSA key; 2048 is the minimum."
+     },
+     {
+      "level": "fail",
+      "code": "weak-signature",
+      "cert": 0,
+      "message": "The leaf (weak.test.local) is signed with sha1WithRSA; SHA-1/MD5 signatures can be forged and browsers reject them."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "weak.pem",
+   "now": 1803663261,
+   "host": "test.local",
+   "label": "soon",
+   "result": {
+    "status": "fail",
+    "days_left": 5,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "expiring",
+      "cert": 0,
+      "message": "The leaf (weak.test.local) expires in 5 day(s), on 2027-03-03."
+     },
+     {
+      "level": "fail",
+      "code": "weak-key",
+      "cert": 0,
+      "message": "The leaf (weak.test.local) uses a 1024-bit RSA key; 2048 is the minimum."
+     },
+     {
+      "level": "fail",
+      "code": "weak-signature",
+      "cert": 0,
+      "message": "The leaf (weak.test.local) is signed with sha1WithRSA; SHA-1/MD5 signatures can be forged and browsers reject them."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for weak.test.local, not test.local."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "weak.pem",
+   "now": 1803663261,
+   "host": "www.test.local",
+   "label": "soon",
+   "result": {
+    "status": "fail",
+    "days_left": 5,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "expiring",
+      "cert": 0,
+      "message": "The leaf (weak.test.local) expires in 5 day(s), on 2027-03-03."
+     },
+     {
+      "level": "fail",
+      "code": "weak-key",
+      "cert": 0,
+      "message": "The leaf (weak.test.local) uses a 1024-bit RSA key; 2048 is the minimum."
+     },
+     {
+      "level": "fail",
+      "code": "weak-signature",
+      "cert": 0,
+      "message": "The leaf (weak.test.local) is signed with sha1WithRSA; SHA-1/MD5 signatures can be forged and browsers reject them."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for weak.test.local, not www.test.local."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "weak.pem",
+   "now": 1803663261,
+   "host": "a.b.test.local",
+   "label": "soon",
+   "result": {
+    "status": "fail",
+    "days_left": 5,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "expiring",
+      "cert": 0,
+      "message": "The leaf (weak.test.local) expires in 5 day(s), on 2027-03-03."
+     },
+     {
+      "level": "fail",
+      "code": "weak-key",
+      "cert": 0,
+      "message": "The leaf (weak.test.local) uses a 1024-bit RSA key; 2048 is the minimum."
+     },
+     {
+      "level": "fail",
+      "code": "weak-signature",
+      "cert": 0,
+      "message": "The leaf (weak.test.local) is signed with sha1WithRSA; SHA-1/MD5 signatures can be forged and browsers reject them."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for weak.test.local, not a.b.test.local."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "weak.pem",
+   "now": 1803663261,
+   "host": "127.0.0.1",
+   "label": "soon",
+   "result": {
+    "status": "fail",
+    "days_left": 5,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "expiring",
+      "cert": 0,
+      "message": "The leaf (weak.test.local) expires in 5 day(s), on 2027-03-03."
+     },
+     {
+      "level": "fail",
+      "code": "weak-key",
+      "cert": 0,
+      "message": "The leaf (weak.test.local) uses a 1024-bit RSA key; 2048 is the minimum."
+     },
+     {
+      "level": "fail",
+      "code": "weak-signature",
+      "cert": 0,
+      "message": "The leaf (weak.test.local) is signed with sha1WithRSA; SHA-1/MD5 signatures can be forged and browsers reject them."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for weak.test.local, not 127.0.0.1."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "weak.pem",
+   "now": 1803663261,
+   "host": "nas.home",
+   "label": "soon",
+   "result": {
+    "status": "fail",
+    "days_left": 5,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "expiring",
+      "cert": 0,
+      "message": "The leaf (weak.test.local) expires in 5 day(s), on 2027-03-03."
+     },
+     {
+      "level": "fail",
+      "code": "weak-key",
+      "cert": 0,
+      "message": "The leaf (weak.test.local) uses a 1024-bit RSA key; 2048 is the minimum."
+     },
+     {
+      "level": "fail",
+      "code": "weak-signature",
+      "cert": 0,
+      "message": "The leaf (weak.test.local) is signed with sha1WithRSA; SHA-1/MD5 signatures can be forged and browsers reject them."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for weak.test.local, not nas.home."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "weak.pem",
+   "now": 1803663261,
+   "host": "evil.com",
+   "label": "soon",
+   "result": {
+    "status": "fail",
+    "days_left": 5,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "expiring",
+      "cert": 0,
+      "message": "The leaf (weak.test.local) expires in 5 day(s), on 2027-03-03."
+     },
+     {
+      "level": "fail",
+      "code": "weak-key",
+      "cert": 0,
+      "message": "The leaf (weak.test.local) uses a 1024-bit RSA key; 2048 is the minimum."
+     },
+     {
+      "level": "fail",
+      "code": "weak-signature",
+      "cert": 0,
+      "message": "The leaf (weak.test.local) is signed with sha1WithRSA; SHA-1/MD5 signatures can be forged and browsers reject them."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for weak.test.local, not evil.com."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "weak.pem",
+   "now": 1804354461,
+   "host": null,
+   "label": "expired",
+   "result": {
+    "status": "fail",
+    "days_left": -3,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "expired",
+      "cert": 0,
+      "message": "The leaf (weak.test.local) expired on 2027-03-03 (3 days ago)."
+     },
+     {
+      "level": "fail",
+      "code": "weak-key",
+      "cert": 0,
+      "message": "The leaf (weak.test.local) uses a 1024-bit RSA key; 2048 is the minimum."
+     },
+     {
+      "level": "fail",
+      "code": "weak-signature",
+      "cert": 0,
+      "message": "The leaf (weak.test.local) is signed with sha1WithRSA; SHA-1/MD5 signatures can be forged and browsers reject them."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "weak.pem",
+   "now": 1804354461,
+   "host": "test.local",
+   "label": "expired",
+   "result": {
+    "status": "fail",
+    "days_left": -3,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "expired",
+      "cert": 0,
+      "message": "The leaf (weak.test.local) expired on 2027-03-03 (3 days ago)."
+     },
+     {
+      "level": "fail",
+      "code": "weak-key",
+      "cert": 0,
+      "message": "The leaf (weak.test.local) uses a 1024-bit RSA key; 2048 is the minimum."
+     },
+     {
+      "level": "fail",
+      "code": "weak-signature",
+      "cert": 0,
+      "message": "The leaf (weak.test.local) is signed with sha1WithRSA; SHA-1/MD5 signatures can be forged and browsers reject them."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for weak.test.local, not test.local."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "weak.pem",
+   "now": 1804354461,
+   "host": "www.test.local",
+   "label": "expired",
+   "result": {
+    "status": "fail",
+    "days_left": -3,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "expired",
+      "cert": 0,
+      "message": "The leaf (weak.test.local) expired on 2027-03-03 (3 days ago)."
+     },
+     {
+      "level": "fail",
+      "code": "weak-key",
+      "cert": 0,
+      "message": "The leaf (weak.test.local) uses a 1024-bit RSA key; 2048 is the minimum."
+     },
+     {
+      "level": "fail",
+      "code": "weak-signature",
+      "cert": 0,
+      "message": "The leaf (weak.test.local) is signed with sha1WithRSA; SHA-1/MD5 signatures can be forged and browsers reject them."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for weak.test.local, not www.test.local."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "weak.pem",
+   "now": 1804354461,
+   "host": "a.b.test.local",
+   "label": "expired",
+   "result": {
+    "status": "fail",
+    "days_left": -3,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "expired",
+      "cert": 0,
+      "message": "The leaf (weak.test.local) expired on 2027-03-03 (3 days ago)."
+     },
+     {
+      "level": "fail",
+      "code": "weak-key",
+      "cert": 0,
+      "message": "The leaf (weak.test.local) uses a 1024-bit RSA key; 2048 is the minimum."
+     },
+     {
+      "level": "fail",
+      "code": "weak-signature",
+      "cert": 0,
+      "message": "The leaf (weak.test.local) is signed with sha1WithRSA; SHA-1/MD5 signatures can be forged and browsers reject them."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for weak.test.local, not a.b.test.local."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "weak.pem",
+   "now": 1804354461,
+   "host": "127.0.0.1",
+   "label": "expired",
+   "result": {
+    "status": "fail",
+    "days_left": -3,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "expired",
+      "cert": 0,
+      "message": "The leaf (weak.test.local) expired on 2027-03-03 (3 days ago)."
+     },
+     {
+      "level": "fail",
+      "code": "weak-key",
+      "cert": 0,
+      "message": "The leaf (weak.test.local) uses a 1024-bit RSA key; 2048 is the minimum."
+     },
+     {
+      "level": "fail",
+      "code": "weak-signature",
+      "cert": 0,
+      "message": "The leaf (weak.test.local) is signed with sha1WithRSA; SHA-1/MD5 signatures can be forged and browsers reject them."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for weak.test.local, not 127.0.0.1."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "weak.pem",
+   "now": 1804354461,
+   "host": "nas.home",
+   "label": "expired",
+   "result": {
+    "status": "fail",
+    "days_left": -3,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "expired",
+      "cert": 0,
+      "message": "The leaf (weak.test.local) expired on 2027-03-03 (3 days ago)."
+     },
+     {
+      "level": "fail",
+      "code": "weak-key",
+      "cert": 0,
+      "message": "The leaf (weak.test.local) uses a 1024-bit RSA key; 2048 is the minimum."
+     },
+     {
+      "level": "fail",
+      "code": "weak-signature",
+      "cert": 0,
+      "message": "The leaf (weak.test.local) is signed with sha1WithRSA; SHA-1/MD5 signatures can be forged and browsers reject them."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for weak.test.local, not nas.home."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "weak.pem",
+   "now": 1804354461,
+   "host": "evil.com",
+   "label": "expired",
+   "result": {
+    "status": "fail",
+    "days_left": -3,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "expired",
+      "cert": 0,
+      "message": "The leaf (weak.test.local) expired on 2027-03-03 (3 days ago)."
+     },
+     {
+      "level": "fail",
+      "code": "weak-key",
+      "cert": 0,
+      "message": "The leaf (weak.test.local) uses a 1024-bit RSA key; 2048 is the minimum."
+     },
+     {
+      "level": "fail",
+      "code": "weak-signature",
+      "cert": 0,
+      "message": "The leaf (weak.test.local) is signed with sha1WithRSA; SHA-1/MD5 signatures can be forged and browsers reject them."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for weak.test.local, not evil.com."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "selfsigned-ec.pem",
+   "now": 1796232861,
+   "host": null,
+   "label": "before",
+   "result": {
+    "status": "fail",
+    "days_left": 31,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "not-yet-valid",
+      "cert": 0,
+      "message": "The leaf (nas.home) isn't valid until 2026-12-03."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "selfsigned-ec.pem",
+   "now": 1796232861,
+   "host": "test.local",
+   "label": "before",
+   "result": {
+    "status": "fail",
+    "days_left": 31,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "not-yet-valid",
+      "cert": 0,
+      "message": "The leaf (nas.home) isn't valid until 2026-12-03."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for nas.home, not test.local."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "selfsigned-ec.pem",
+   "now": 1796232861,
+   "host": "www.test.local",
+   "label": "before",
+   "result": {
+    "status": "fail",
+    "days_left": 31,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "not-yet-valid",
+      "cert": 0,
+      "message": "The leaf (nas.home) isn't valid until 2026-12-03."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for nas.home, not www.test.local."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "selfsigned-ec.pem",
+   "now": 1796232861,
+   "host": "a.b.test.local",
+   "label": "before",
+   "result": {
+    "status": "fail",
+    "days_left": 31,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "not-yet-valid",
+      "cert": 0,
+      "message": "The leaf (nas.home) isn't valid until 2026-12-03."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for nas.home, not a.b.test.local."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "selfsigned-ec.pem",
+   "now": 1796232861,
+   "host": "127.0.0.1",
+   "label": "before",
+   "result": {
+    "status": "fail",
+    "days_left": 31,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "not-yet-valid",
+      "cert": 0,
+      "message": "The leaf (nas.home) isn't valid until 2026-12-03."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for nas.home, not 127.0.0.1."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "selfsigned-ec.pem",
+   "now": 1796232861,
+   "host": "nas.home",
+   "label": "before",
+   "result": {
+    "status": "fail",
+    "days_left": 31,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "not-yet-valid",
+      "cert": 0,
+      "message": "The leaf (nas.home) isn't valid until 2026-12-03."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "selfsigned-ec.pem",
+   "now": 1796232861,
+   "host": "evil.com",
+   "label": "before",
+   "result": {
+    "status": "fail",
+    "days_left": 31,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "not-yet-valid",
+      "cert": 0,
+      "message": "The leaf (nas.home) isn't valid until 2026-12-03."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for nas.home, not evil.com."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "selfsigned-ec.pem",
+   "now": 1797183261,
+   "host": null,
+   "label": "fresh",
+   "result": {
+    "status": "fail",
+    "days_left": 20,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "expiring",
+      "cert": 0,
+      "message": "The leaf (nas.home) expires in 20 day(s), on 2027-01-02."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "selfsigned-ec.pem",
+   "now": 1797183261,
+   "host": "test.local",
+   "label": "fresh",
+   "result": {
+    "status": "fail",
+    "days_left": 20,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "expiring",
+      "cert": 0,
+      "message": "The leaf (nas.home) expires in 20 day(s), on 2027-01-02."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for nas.home, not test.local."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "selfsigned-ec.pem",
+   "now": 1797183261,
+   "host": "www.test.local",
+   "label": "fresh",
+   "result": {
+    "status": "fail",
+    "days_left": 20,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "expiring",
+      "cert": 0,
+      "message": "The leaf (nas.home) expires in 20 day(s), on 2027-01-02."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for nas.home, not www.test.local."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "selfsigned-ec.pem",
+   "now": 1797183261,
+   "host": "a.b.test.local",
+   "label": "fresh",
+   "result": {
+    "status": "fail",
+    "days_left": 20,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "expiring",
+      "cert": 0,
+      "message": "The leaf (nas.home) expires in 20 day(s), on 2027-01-02."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for nas.home, not a.b.test.local."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "selfsigned-ec.pem",
+   "now": 1797183261,
+   "host": "127.0.0.1",
+   "label": "fresh",
+   "result": {
+    "status": "fail",
+    "days_left": 20,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "expiring",
+      "cert": 0,
+      "message": "The leaf (nas.home) expires in 20 day(s), on 2027-01-02."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for nas.home, not 127.0.0.1."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "selfsigned-ec.pem",
+   "now": 1797183261,
+   "host": "nas.home",
+   "label": "fresh",
+   "result": {
+    "status": "fail",
+    "days_left": 20,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "expiring",
+      "cert": 0,
+      "message": "The leaf (nas.home) expires in 20 day(s), on 2027-01-02."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "selfsigned-ec.pem",
+   "now": 1797183261,
+   "host": "evil.com",
+   "label": "fresh",
+   "result": {
+    "status": "fail",
+    "days_left": 20,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "expiring",
+      "cert": 0,
+      "message": "The leaf (nas.home) expires in 20 day(s), on 2027-01-02."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for nas.home, not evil.com."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "selfsigned-ec.pem",
+   "now": 1798479261,
+   "host": null,
+   "label": "soon",
+   "result": {
+    "status": "fail",
+    "days_left": 5,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "expiring",
+      "cert": 0,
+      "message": "The leaf (nas.home) expires in 5 day(s), on 2027-01-02."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "selfsigned-ec.pem",
+   "now": 1798479261,
+   "host": "test.local",
+   "label": "soon",
+   "result": {
+    "status": "fail",
+    "days_left": 5,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "expiring",
+      "cert": 0,
+      "message": "The leaf (nas.home) expires in 5 day(s), on 2027-01-02."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for nas.home, not test.local."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "selfsigned-ec.pem",
+   "now": 1798479261,
+   "host": "www.test.local",
+   "label": "soon",
+   "result": {
+    "status": "fail",
+    "days_left": 5,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "expiring",
+      "cert": 0,
+      "message": "The leaf (nas.home) expires in 5 day(s), on 2027-01-02."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for nas.home, not www.test.local."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "selfsigned-ec.pem",
+   "now": 1798479261,
+   "host": "a.b.test.local",
+   "label": "soon",
+   "result": {
+    "status": "fail",
+    "days_left": 5,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "expiring",
+      "cert": 0,
+      "message": "The leaf (nas.home) expires in 5 day(s), on 2027-01-02."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for nas.home, not a.b.test.local."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "selfsigned-ec.pem",
+   "now": 1798479261,
+   "host": "127.0.0.1",
+   "label": "soon",
+   "result": {
+    "status": "fail",
+    "days_left": 5,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "expiring",
+      "cert": 0,
+      "message": "The leaf (nas.home) expires in 5 day(s), on 2027-01-02."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for nas.home, not 127.0.0.1."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "selfsigned-ec.pem",
+   "now": 1798479261,
+   "host": "nas.home",
+   "label": "soon",
+   "result": {
+    "status": "fail",
+    "days_left": 5,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "expiring",
+      "cert": 0,
+      "message": "The leaf (nas.home) expires in 5 day(s), on 2027-01-02."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "selfsigned-ec.pem",
+   "now": 1798479261,
+   "host": "evil.com",
+   "label": "soon",
+   "result": {
+    "status": "fail",
+    "days_left": 5,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "expiring",
+      "cert": 0,
+      "message": "The leaf (nas.home) expires in 5 day(s), on 2027-01-02."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for nas.home, not evil.com."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "selfsigned-ec.pem",
+   "now": 1799170461,
+   "host": null,
+   "label": "expired",
+   "result": {
+    "status": "fail",
+    "days_left": -3,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "expired",
+      "cert": 0,
+      "message": "The leaf (nas.home) expired on 2027-01-02 (3 days ago)."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "selfsigned-ec.pem",
+   "now": 1799170461,
+   "host": "test.local",
+   "label": "expired",
+   "result": {
+    "status": "fail",
+    "days_left": -3,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "expired",
+      "cert": 0,
+      "message": "The leaf (nas.home) expired on 2027-01-02 (3 days ago)."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for nas.home, not test.local."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "selfsigned-ec.pem",
+   "now": 1799170461,
+   "host": "www.test.local",
+   "label": "expired",
+   "result": {
+    "status": "fail",
+    "days_left": -3,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "expired",
+      "cert": 0,
+      "message": "The leaf (nas.home) expired on 2027-01-02 (3 days ago)."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for nas.home, not www.test.local."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "selfsigned-ec.pem",
+   "now": 1799170461,
+   "host": "a.b.test.local",
+   "label": "expired",
+   "result": {
+    "status": "fail",
+    "days_left": -3,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "expired",
+      "cert": 0,
+      "message": "The leaf (nas.home) expired on 2027-01-02 (3 days ago)."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for nas.home, not a.b.test.local."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "selfsigned-ec.pem",
+   "now": 1799170461,
+   "host": "127.0.0.1",
+   "label": "expired",
+   "result": {
+    "status": "fail",
+    "days_left": -3,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "expired",
+      "cert": 0,
+      "message": "The leaf (nas.home) expired on 2027-01-02 (3 days ago)."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for nas.home, not 127.0.0.1."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "selfsigned-ec.pem",
+   "now": 1799170461,
+   "host": "nas.home",
+   "label": "expired",
+   "result": {
+    "status": "fail",
+    "days_left": -3,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "expired",
+      "cert": 0,
+      "message": "The leaf (nas.home) expired on 2027-01-02 (3 days ago)."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "selfsigned-ec.pem",
+   "now": 1799170461,
+   "host": "evil.com",
+   "label": "expired",
+   "result": {
+    "status": "fail",
+    "days_left": -3,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "expired",
+      "cert": 0,
+      "message": "The leaf (nas.home) expired on 2027-01-02 (3 days ago)."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for nas.home, not evil.com."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "ed25519.pem",
+   "now": 1796232861,
+   "host": null,
+   "label": "before",
+   "result": {
+    "status": "fail",
+    "days_left": 31,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "not-yet-valid",
+      "cert": 0,
+      "message": "The leaf (ed.test) isn't valid until 2026-12-03."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "ed25519.pem",
+   "now": 1796232861,
+   "host": "test.local",
+   "label": "before",
+   "result": {
+    "status": "fail",
+    "days_left": 31,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "not-yet-valid",
+      "cert": 0,
+      "message": "The leaf (ed.test) isn't valid until 2026-12-03."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for ed.test, not test.local."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "ed25519.pem",
+   "now": 1796232861,
+   "host": "www.test.local",
+   "label": "before",
+   "result": {
+    "status": "fail",
+    "days_left": 31,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "not-yet-valid",
+      "cert": 0,
+      "message": "The leaf (ed.test) isn't valid until 2026-12-03."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for ed.test, not www.test.local."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "ed25519.pem",
+   "now": 1796232861,
+   "host": "a.b.test.local",
+   "label": "before",
+   "result": {
+    "status": "fail",
+    "days_left": 31,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "not-yet-valid",
+      "cert": 0,
+      "message": "The leaf (ed.test) isn't valid until 2026-12-03."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for ed.test, not a.b.test.local."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "ed25519.pem",
+   "now": 1796232861,
+   "host": "127.0.0.1",
+   "label": "before",
+   "result": {
+    "status": "fail",
+    "days_left": 31,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "not-yet-valid",
+      "cert": 0,
+      "message": "The leaf (ed.test) isn't valid until 2026-12-03."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for ed.test, not 127.0.0.1."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "ed25519.pem",
+   "now": 1796232861,
+   "host": "nas.home",
+   "label": "before",
+   "result": {
+    "status": "fail",
+    "days_left": 31,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "not-yet-valid",
+      "cert": 0,
+      "message": "The leaf (ed.test) isn't valid until 2026-12-03."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for ed.test, not nas.home."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "ed25519.pem",
+   "now": 1796232861,
+   "host": "evil.com",
+   "label": "before",
+   "result": {
+    "status": "fail",
+    "days_left": 31,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "not-yet-valid",
+      "cert": 0,
+      "message": "The leaf (ed.test) isn't valid until 2026-12-03."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for ed.test, not evil.com."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "ed25519.pem",
+   "now": 1797183261,
+   "host": null,
+   "label": "fresh",
+   "result": {
+    "status": "fail",
+    "days_left": 20,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "expiring",
+      "cert": 0,
+      "message": "The leaf (ed.test) expires in 20 day(s), on 2027-01-02."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "ed25519.pem",
+   "now": 1797183261,
+   "host": "test.local",
+   "label": "fresh",
+   "result": {
+    "status": "fail",
+    "days_left": 20,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "expiring",
+      "cert": 0,
+      "message": "The leaf (ed.test) expires in 20 day(s), on 2027-01-02."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for ed.test, not test.local."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "ed25519.pem",
+   "now": 1797183261,
+   "host": "www.test.local",
+   "label": "fresh",
+   "result": {
+    "status": "fail",
+    "days_left": 20,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "expiring",
+      "cert": 0,
+      "message": "The leaf (ed.test) expires in 20 day(s), on 2027-01-02."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for ed.test, not www.test.local."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "ed25519.pem",
+   "now": 1797183261,
+   "host": "a.b.test.local",
+   "label": "fresh",
+   "result": {
+    "status": "fail",
+    "days_left": 20,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "expiring",
+      "cert": 0,
+      "message": "The leaf (ed.test) expires in 20 day(s), on 2027-01-02."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for ed.test, not a.b.test.local."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "ed25519.pem",
+   "now": 1797183261,
+   "host": "127.0.0.1",
+   "label": "fresh",
+   "result": {
+    "status": "fail",
+    "days_left": 20,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "expiring",
+      "cert": 0,
+      "message": "The leaf (ed.test) expires in 20 day(s), on 2027-01-02."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for ed.test, not 127.0.0.1."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "ed25519.pem",
+   "now": 1797183261,
+   "host": "nas.home",
+   "label": "fresh",
+   "result": {
+    "status": "fail",
+    "days_left": 20,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "expiring",
+      "cert": 0,
+      "message": "The leaf (ed.test) expires in 20 day(s), on 2027-01-02."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for ed.test, not nas.home."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "ed25519.pem",
+   "now": 1797183261,
+   "host": "evil.com",
+   "label": "fresh",
+   "result": {
+    "status": "fail",
+    "days_left": 20,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "expiring",
+      "cert": 0,
+      "message": "The leaf (ed.test) expires in 20 day(s), on 2027-01-02."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for ed.test, not evil.com."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "ed25519.pem",
+   "now": 1798479261,
+   "host": null,
+   "label": "soon",
+   "result": {
+    "status": "fail",
+    "days_left": 5,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "expiring",
+      "cert": 0,
+      "message": "The leaf (ed.test) expires in 5 day(s), on 2027-01-02."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "ed25519.pem",
+   "now": 1798479261,
+   "host": "test.local",
+   "label": "soon",
+   "result": {
+    "status": "fail",
+    "days_left": 5,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "expiring",
+      "cert": 0,
+      "message": "The leaf (ed.test) expires in 5 day(s), on 2027-01-02."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for ed.test, not test.local."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "ed25519.pem",
+   "now": 1798479261,
+   "host": "www.test.local",
+   "label": "soon",
+   "result": {
+    "status": "fail",
+    "days_left": 5,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "expiring",
+      "cert": 0,
+      "message": "The leaf (ed.test) expires in 5 day(s), on 2027-01-02."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for ed.test, not www.test.local."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "ed25519.pem",
+   "now": 1798479261,
+   "host": "a.b.test.local",
+   "label": "soon",
+   "result": {
+    "status": "fail",
+    "days_left": 5,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "expiring",
+      "cert": 0,
+      "message": "The leaf (ed.test) expires in 5 day(s), on 2027-01-02."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for ed.test, not a.b.test.local."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "ed25519.pem",
+   "now": 1798479261,
+   "host": "127.0.0.1",
+   "label": "soon",
+   "result": {
+    "status": "fail",
+    "days_left": 5,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "expiring",
+      "cert": 0,
+      "message": "The leaf (ed.test) expires in 5 day(s), on 2027-01-02."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for ed.test, not 127.0.0.1."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "ed25519.pem",
+   "now": 1798479261,
+   "host": "nas.home",
+   "label": "soon",
+   "result": {
+    "status": "fail",
+    "days_left": 5,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "expiring",
+      "cert": 0,
+      "message": "The leaf (ed.test) expires in 5 day(s), on 2027-01-02."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for ed.test, not nas.home."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "ed25519.pem",
+   "now": 1798479261,
+   "host": "evil.com",
+   "label": "soon",
+   "result": {
+    "status": "fail",
+    "days_left": 5,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "expiring",
+      "cert": 0,
+      "message": "The leaf (ed.test) expires in 5 day(s), on 2027-01-02."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for ed.test, not evil.com."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "ed25519.pem",
+   "now": 1799170461,
+   "host": null,
+   "label": "expired",
+   "result": {
+    "status": "fail",
+    "days_left": -3,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "expired",
+      "cert": 0,
+      "message": "The leaf (ed.test) expired on 2027-01-02 (3 days ago)."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "ed25519.pem",
+   "now": 1799170461,
+   "host": "test.local",
+   "label": "expired",
+   "result": {
+    "status": "fail",
+    "days_left": -3,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "expired",
+      "cert": 0,
+      "message": "The leaf (ed.test) expired on 2027-01-02 (3 days ago)."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for ed.test, not test.local."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "ed25519.pem",
+   "now": 1799170461,
+   "host": "www.test.local",
+   "label": "expired",
+   "result": {
+    "status": "fail",
+    "days_left": -3,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "expired",
+      "cert": 0,
+      "message": "The leaf (ed.test) expired on 2027-01-02 (3 days ago)."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for ed.test, not www.test.local."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "ed25519.pem",
+   "now": 1799170461,
+   "host": "a.b.test.local",
+   "label": "expired",
+   "result": {
+    "status": "fail",
+    "days_left": -3,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "expired",
+      "cert": 0,
+      "message": "The leaf (ed.test) expired on 2027-01-02 (3 days ago)."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for ed.test, not a.b.test.local."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "ed25519.pem",
+   "now": 1799170461,
+   "host": "127.0.0.1",
+   "label": "expired",
+   "result": {
+    "status": "fail",
+    "days_left": -3,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "expired",
+      "cert": 0,
+      "message": "The leaf (ed.test) expired on 2027-01-02 (3 days ago)."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for ed.test, not 127.0.0.1."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "ed25519.pem",
+   "now": 1799170461,
+   "host": "nas.home",
+   "label": "expired",
+   "result": {
+    "status": "fail",
+    "days_left": -3,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "expired",
+      "cert": 0,
+      "message": "The leaf (ed.test) expired on 2027-01-02 (3 days ago)."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for ed.test, not nas.home."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "ed25519.pem",
+   "now": 1799170461,
+   "host": "evil.com",
+   "label": "expired",
+   "result": {
+    "status": "fail",
+    "days_left": -3,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "expired",
+      "cert": 0,
+      "message": "The leaf (ed.test) expired on 2027-01-02 (3 days ago)."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for ed.test, not evil.com."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "fail",
+      "code": "self-signed",
+      "cert": 0,
+      "message": "Self-signed: browsers won't trust it. Fine for a home lab; use Let's Encrypt for anything public."
+     }
+    ]
+   }
+  },
+  {
+   "file": "longleaf.pem",
+   "now": 1796232861,
+   "host": null,
+   "label": "before",
+   "result": {
+    "status": "fail",
+    "days_left": 826,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "not-yet-valid",
+      "cert": 0,
+      "message": "The leaf (test.local) isn't valid until 2026-12-03."
+     },
+     {
+      "level": "warn",
+      "code": "long-validity",
+      "cert": 0,
+      "message": "Valid for 825 days; browsers reject server certificates valid for more than 398."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "longleaf.pem",
+   "now": 1796232861,
+   "host": "test.local",
+   "label": "before",
+   "result": {
+    "status": "fail",
+    "days_left": 826,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "not-yet-valid",
+      "cert": 0,
+      "message": "The leaf (test.local) isn't valid until 2026-12-03."
+     },
+     {
+      "level": "warn",
+      "code": "long-validity",
+      "cert": 0,
+      "message": "Valid for 825 days; browsers reject server certificates valid for more than 398."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "longleaf.pem",
+   "now": 1796232861,
+   "host": "www.test.local",
+   "label": "before",
+   "result": {
+    "status": "fail",
+    "days_left": 826,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "not-yet-valid",
+      "cert": 0,
+      "message": "The leaf (test.local) isn't valid until 2026-12-03."
+     },
+     {
+      "level": "warn",
+      "code": "long-validity",
+      "cert": 0,
+      "message": "Valid for 825 days; browsers reject server certificates valid for more than 398."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "longleaf.pem",
+   "now": 1796232861,
+   "host": "a.b.test.local",
+   "label": "before",
+   "result": {
+    "status": "fail",
+    "days_left": 826,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "not-yet-valid",
+      "cert": 0,
+      "message": "The leaf (test.local) isn't valid until 2026-12-03."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for test.local, *.test.local, 127.0.0.1, not a.b.test.local."
+     },
+     {
+      "level": "warn",
+      "code": "long-validity",
+      "cert": 0,
+      "message": "Valid for 825 days; browsers reject server certificates valid for more than 398."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "longleaf.pem",
+   "now": 1796232861,
+   "host": "127.0.0.1",
+   "label": "before",
+   "result": {
+    "status": "fail",
+    "days_left": 826,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "not-yet-valid",
+      "cert": 0,
+      "message": "The leaf (test.local) isn't valid until 2026-12-03."
+     },
+     {
+      "level": "warn",
+      "code": "long-validity",
+      "cert": 0,
+      "message": "Valid for 825 days; browsers reject server certificates valid for more than 398."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "longleaf.pem",
+   "now": 1796232861,
+   "host": "nas.home",
+   "label": "before",
+   "result": {
+    "status": "fail",
+    "days_left": 826,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "not-yet-valid",
+      "cert": 0,
+      "message": "The leaf (test.local) isn't valid until 2026-12-03."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for test.local, *.test.local, 127.0.0.1, not nas.home."
+     },
+     {
+      "level": "warn",
+      "code": "long-validity",
+      "cert": 0,
+      "message": "Valid for 825 days; browsers reject server certificates valid for more than 398."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "longleaf.pem",
+   "now": 1796232861,
+   "host": "evil.com",
+   "label": "before",
+   "result": {
+    "status": "fail",
+    "days_left": 826,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "not-yet-valid",
+      "cert": 0,
+      "message": "The leaf (test.local) isn't valid until 2026-12-03."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for test.local, *.test.local, 127.0.0.1, not evil.com."
+     },
+     {
+      "level": "warn",
+      "code": "long-validity",
+      "cert": 0,
+      "message": "Valid for 825 days; browsers reject server certificates valid for more than 398."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "longleaf.pem",
+   "now": 1797183261,
+   "host": null,
+   "label": "fresh",
+   "result": {
+    "status": "warn",
+    "days_left": 815,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "long-validity",
+      "cert": 0,
+      "message": "Valid for 825 days; browsers reject server certificates valid for more than 398."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "longleaf.pem",
+   "now": 1797183261,
+   "host": "test.local",
+   "label": "fresh",
+   "result": {
+    "status": "warn",
+    "days_left": 815,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "long-validity",
+      "cert": 0,
+      "message": "Valid for 825 days; browsers reject server certificates valid for more than 398."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "longleaf.pem",
+   "now": 1797183261,
+   "host": "www.test.local",
+   "label": "fresh",
+   "result": {
+    "status": "warn",
+    "days_left": 815,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "long-validity",
+      "cert": 0,
+      "message": "Valid for 825 days; browsers reject server certificates valid for more than 398."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "longleaf.pem",
+   "now": 1797183261,
+   "host": "a.b.test.local",
+   "label": "fresh",
+   "result": {
+    "status": "fail",
+    "days_left": 815,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for test.local, *.test.local, 127.0.0.1, not a.b.test.local."
+     },
+     {
+      "level": "warn",
+      "code": "long-validity",
+      "cert": 0,
+      "message": "Valid for 825 days; browsers reject server certificates valid for more than 398."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "longleaf.pem",
+   "now": 1797183261,
+   "host": "127.0.0.1",
+   "label": "fresh",
+   "result": {
+    "status": "warn",
+    "days_left": 815,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "long-validity",
+      "cert": 0,
+      "message": "Valid for 825 days; browsers reject server certificates valid for more than 398."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "longleaf.pem",
+   "now": 1797183261,
+   "host": "nas.home",
+   "label": "fresh",
+   "result": {
+    "status": "fail",
+    "days_left": 815,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for test.local, *.test.local, 127.0.0.1, not nas.home."
+     },
+     {
+      "level": "warn",
+      "code": "long-validity",
+      "cert": 0,
+      "message": "Valid for 825 days; browsers reject server certificates valid for more than 398."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "longleaf.pem",
+   "now": 1797183261,
+   "host": "evil.com",
+   "label": "fresh",
+   "result": {
+    "status": "fail",
+    "days_left": 815,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for test.local, *.test.local, 127.0.0.1, not evil.com."
+     },
+     {
+      "level": "warn",
+      "code": "long-validity",
+      "cert": 0,
+      "message": "Valid for 825 days; browsers reject server certificates valid for more than 398."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "longleaf.pem",
+   "now": 1867167261,
+   "host": null,
+   "label": "soon",
+   "result": {
+    "status": "warn",
+    "days_left": 5,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "expiring",
+      "cert": 0,
+      "message": "The leaf (test.local) expires in 5 day(s), on 2029-03-07."
+     },
+     {
+      "level": "warn",
+      "code": "long-validity",
+      "cert": 0,
+      "message": "Valid for 825 days; browsers reject server certificates valid for more than 398."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "longleaf.pem",
+   "now": 1867167261,
+   "host": "test.local",
+   "label": "soon",
+   "result": {
+    "status": "warn",
+    "days_left": 5,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "expiring",
+      "cert": 0,
+      "message": "The leaf (test.local) expires in 5 day(s), on 2029-03-07."
+     },
+     {
+      "level": "warn",
+      "code": "long-validity",
+      "cert": 0,
+      "message": "Valid for 825 days; browsers reject server certificates valid for more than 398."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "longleaf.pem",
+   "now": 1867167261,
+   "host": "www.test.local",
+   "label": "soon",
+   "result": {
+    "status": "warn",
+    "days_left": 5,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "expiring",
+      "cert": 0,
+      "message": "The leaf (test.local) expires in 5 day(s), on 2029-03-07."
+     },
+     {
+      "level": "warn",
+      "code": "long-validity",
+      "cert": 0,
+      "message": "Valid for 825 days; browsers reject server certificates valid for more than 398."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "longleaf.pem",
+   "now": 1867167261,
+   "host": "a.b.test.local",
+   "label": "soon",
+   "result": {
+    "status": "fail",
+    "days_left": 5,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "expiring",
+      "cert": 0,
+      "message": "The leaf (test.local) expires in 5 day(s), on 2029-03-07."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for test.local, *.test.local, 127.0.0.1, not a.b.test.local."
+     },
+     {
+      "level": "warn",
+      "code": "long-validity",
+      "cert": 0,
+      "message": "Valid for 825 days; browsers reject server certificates valid for more than 398."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "longleaf.pem",
+   "now": 1867167261,
+   "host": "127.0.0.1",
+   "label": "soon",
+   "result": {
+    "status": "warn",
+    "days_left": 5,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "expiring",
+      "cert": 0,
+      "message": "The leaf (test.local) expires in 5 day(s), on 2029-03-07."
+     },
+     {
+      "level": "warn",
+      "code": "long-validity",
+      "cert": 0,
+      "message": "Valid for 825 days; browsers reject server certificates valid for more than 398."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "longleaf.pem",
+   "now": 1867167261,
+   "host": "nas.home",
+   "label": "soon",
+   "result": {
+    "status": "fail",
+    "days_left": 5,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "expiring",
+      "cert": 0,
+      "message": "The leaf (test.local) expires in 5 day(s), on 2029-03-07."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for test.local, *.test.local, 127.0.0.1, not nas.home."
+     },
+     {
+      "level": "warn",
+      "code": "long-validity",
+      "cert": 0,
+      "message": "Valid for 825 days; browsers reject server certificates valid for more than 398."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "longleaf.pem",
+   "now": 1867167261,
+   "host": "evil.com",
+   "label": "soon",
+   "result": {
+    "status": "fail",
+    "days_left": 5,
+    "findings": [
+     {
+      "level": "warn",
+      "code": "expiring",
+      "cert": 0,
+      "message": "The leaf (test.local) expires in 5 day(s), on 2029-03-07."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for test.local, *.test.local, 127.0.0.1, not evil.com."
+     },
+     {
+      "level": "warn",
+      "code": "long-validity",
+      "cert": 0,
+      "message": "Valid for 825 days; browsers reject server certificates valid for more than 398."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "longleaf.pem",
+   "now": 1867858461,
+   "host": null,
+   "label": "expired",
+   "result": {
+    "status": "fail",
+    "days_left": -3,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "expired",
+      "cert": 0,
+      "message": "The leaf (test.local) expired on 2029-03-07 (3 days ago)."
+     },
+     {
+      "level": "warn",
+      "code": "long-validity",
+      "cert": 0,
+      "message": "Valid for 825 days; browsers reject server certificates valid for more than 398."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "longleaf.pem",
+   "now": 1867858461,
+   "host": "test.local",
+   "label": "expired",
+   "result": {
+    "status": "fail",
+    "days_left": -3,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "expired",
+      "cert": 0,
+      "message": "The leaf (test.local) expired on 2029-03-07 (3 days ago)."
+     },
+     {
+      "level": "warn",
+      "code": "long-validity",
+      "cert": 0,
+      "message": "Valid for 825 days; browsers reject server certificates valid for more than 398."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "longleaf.pem",
+   "now": 1867858461,
+   "host": "www.test.local",
+   "label": "expired",
+   "result": {
+    "status": "fail",
+    "days_left": -3,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "expired",
+      "cert": 0,
+      "message": "The leaf (test.local) expired on 2029-03-07 (3 days ago)."
+     },
+     {
+      "level": "warn",
+      "code": "long-validity",
+      "cert": 0,
+      "message": "Valid for 825 days; browsers reject server certificates valid for more than 398."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "longleaf.pem",
+   "now": 1867858461,
+   "host": "a.b.test.local",
+   "label": "expired",
+   "result": {
+    "status": "fail",
+    "days_left": -3,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "expired",
+      "cert": 0,
+      "message": "The leaf (test.local) expired on 2029-03-07 (3 days ago)."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for test.local, *.test.local, 127.0.0.1, not a.b.test.local."
+     },
+     {
+      "level": "warn",
+      "code": "long-validity",
+      "cert": 0,
+      "message": "Valid for 825 days; browsers reject server certificates valid for more than 398."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "longleaf.pem",
+   "now": 1867858461,
+   "host": "127.0.0.1",
+   "label": "expired",
+   "result": {
+    "status": "fail",
+    "days_left": -3,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "expired",
+      "cert": 0,
+      "message": "The leaf (test.local) expired on 2029-03-07 (3 days ago)."
+     },
+     {
+      "level": "warn",
+      "code": "long-validity",
+      "cert": 0,
+      "message": "Valid for 825 days; browsers reject server certificates valid for more than 398."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "longleaf.pem",
+   "now": 1867858461,
+   "host": "nas.home",
+   "label": "expired",
+   "result": {
+    "status": "fail",
+    "days_left": -3,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "expired",
+      "cert": 0,
+      "message": "The leaf (test.local) expired on 2029-03-07 (3 days ago)."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for test.local, *.test.local, 127.0.0.1, not nas.home."
+     },
+     {
+      "level": "warn",
+      "code": "long-validity",
+      "cert": 0,
+      "message": "Valid for 825 days; browsers reject server certificates valid for more than 398."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "longleaf.pem",
+   "now": 1867858461,
+   "host": "evil.com",
+   "label": "expired",
+   "result": {
+    "status": "fail",
+    "days_left": -3,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "expired",
+      "cert": 0,
+      "message": "The leaf (test.local) expired on 2029-03-07 (3 days ago)."
+     },
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for test.local, *.test.local, 127.0.0.1, not evil.com."
+     },
+     {
+      "level": "warn",
+      "code": "long-validity",
+      "cert": 0,
+      "message": "Valid for 825 days; browsers reject server certificates valid for more than 398."
+     },
+     {
+      "level": "warn",
+      "code": "incomplete",
+      "cert": -1,
+      "message": "Only the server certificate was sent. Send the intermediate too, or some clients (Android, curl) will fail."
+     }
+    ]
+   }
+  },
+  {
+   "file": "intermediate+leaf+root",
+   "now": 1796405661,
+   "host": "test.local",
+   "label": "order",
+   "result": {
+    "status": "fail",
+    "days_left": 1824,
+    "findings": [
+     {
+      "level": "fail",
+      "code": "hostname",
+      "cert": 0,
+      "message": "The certificate is for certwatch Test Intermediate, not test.local."
+     },
+     {
+      "level": "warn",
+      "code": "no-san",
+      "cert": 0,
+      "message": "The certificate has no subjectAltName; modern browsers require one."
+     },
+     {
+      "level": "warn",
+      "code": "leaf-is-ca",
+      "cert": 0,
+      "message": "The first certificate is a CA certificate, not a server certificate."
+     },
+     {
+      "level": "warn",
+      "code": "order",
+      "cert": 0,
+      "message": "Certificate 1 (certwatch Test Intermediate) isn't issued by the next one (test.local); the chain is out of order or missing an intermediate."
+     },
+     {
+      "level": "warn",
+      "code": "order",
+      "cert": 1,
+      "message": "Certificate 2 (test.local) isn't issued by the next one (certwatch Test Root); the chain is out of order or missing an intermediate."
+     },
+     {
+      "level": "info",
+      "code": "root-sent",
+      "cert": 2,
+      "message": "The root certificate is included; clients already have it, so it's just extra bytes."
+     }
+    ]
+   }
+  }
+ ]
+}

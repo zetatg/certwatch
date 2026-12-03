@@ -1,0 +1,43 @@
+:root { --bg: #0e0e10; --card: #17171a; --line: #2a2a30; --text: #ececf1; --muted: #9a9aa6; --accent: #f5c518; --ok: #3ecf8e; --warn: #f5a524; --fail: #f2555a; --info: #5ab4f2; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 15px/1.55 Inter, system-ui, -apple-system, Segoe UI, sans-serif; }
+main { max-width: 820px; margin: 0 auto; padding: 36px 20px 60px; }
+h1 { font: 700 2.2rem ui-monospace, Menlo, Consolas, monospace; margin: 0 0 8px; letter-spacing: -.02em; }
+h2 { font-size: 1.1rem; margin: 30px 0 8px; }
+.lead { color: #c9c9d3; margin: 0 0 18px; }
+.muted { color: var(--muted); font-size: .88rem; }
+code { font-family: ui-monospace, Menlo, Consolas, monospace; background: #f5c51818; color: var(--accent); padding: 1px 5px; border-radius: 4px; font-size: .86em; word-break: break-word; }
+.how { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 10px 14px; margin-bottom: 14px; font-size: .9rem; }
+.how summary { cursor: pointer; color: var(--accent); }
+.how ul { margin: 8px 0 2px; padding-left: 18px; color: #c9c9d3; }
+.how li { margin-bottom: 4px; }
+textarea, input { background: var(--card); color: var(--text); border: 1px solid var(--line); border-radius: 8px; font: inherit; }
+textarea { width: 100%; padding: 12px; font: 12.5px/1.45 ui-monospace, Menlo, Consolas, monospace; resize: vertical; }
+textarea:focus, input:focus { outline: none; border-color: var(--accent); }
+input { padding: 6px 9px; }
+#host { width: 220px; } #warn { width: 64px; }
+.bar { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; margin-top: 10px; color: var(--muted); font-size: .85rem; }
+.bar label { display: flex; gap: 6px; align-items: center; }
+.presets button { margin-left: 5px; }
+button { font: inherit; cursor: pointer; border-radius: 999px; border: 1px solid var(--line); background: var(--card); color: var(--text); padding: 3px 10px; font-size: .8rem; }
+button:hover { border-color: var(--accent); }
+.err { color: var(--fail); font-size: .9rem; }
+.head { display: flex; gap: 18px; align-items: center; margin: 26px 0 14px; }
+.badge { min-width: 84px; height: 84px; padding: 0 14px; border-radius: 16px; display: grid; place-items: center; font: 800 1.5rem ui-monospace, Menlo, Consolas, monospace; color: #111; }
+.badge.ok { background: var(--ok); } .badge.warn { background: var(--warn); } .badge.fail { background: var(--fail); }
+.days { font-size: 1.3rem; font-weight: 600; }
+.f { border: 1px solid var(--line); border-left: 4px solid; background: var(--card); border-radius: 8px; padding: 8px 14px; margin-bottom: 7px; font-size: .92rem; }
+.f.fail { border-left-color: var(--fail); } .f.warn { border-left-color: var(--warn); } .f.info { border-left-color: var(--info); }
+.f b { font: 600 11px ui-monospace, Menlo, Consolas, monospace; margin-right: 8px; text-transform: uppercase; }
+.f.fail b { color: var(--fail); } .f.warn b { color: var(--warn); } .f.info b { color: var(--info); }
+.cert { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; margin-bottom: 10px; position: relative; }
+.cert + .cert::before { content: "↑ issued by"; position: absolute; top: -10px; left: 16px; transform: translateY(-50%); font-size: .7rem; color: var(--muted); }
+.cert .r { font: 600 11px ui-monospace, Menlo, Consolas, monospace; color: var(--accent); text-transform: uppercase; letter-spacing: .05em; }
+.cert .n { font-weight: 600; font-size: 1.02rem; margin: 2px 0 6px; word-break: break-word; }
+.cert dl { display: grid; grid-template-columns: 110px 1fr; gap: 3px 10px; margin: 0; font-size: .85rem; }
+.cert dt { color: var(--muted); } .cert dd { margin: 0; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: .8rem; word-break: break-all; }
+.life { height: 6px; background: var(--line); border-radius: 3px; margin: 8px 0 10px; position: relative; overflow: hidden; }
+.life i { position: absolute; top: 0; bottom: 0; left: 0; background: var(--ok); border-radius: 3px; }
+.life.warn i { background: var(--warn); } .life.fail i { background: var(--fail); }
+footer { margin-top: 56px; color: var(--muted); font-size: .85rem; }
+footer a { color: var(--accent); }

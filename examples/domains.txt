@@ -1,0 +1,4 @@
+# one host per line; host:port for non-443; comments with #
+example.com
+www.example.com
+mail.example.com:993

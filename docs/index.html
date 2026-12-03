@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>certwatch: check a TLS certificate chain</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>certwatch</h1>
+  <p class="lead">Paste a site's TLS certificates to see when they expire and whether the chain is in the right order. It also checks for weak keys or signatures and whether the certificate covers your hostname. Everything is parsed in your browser.</p>
+
+  <details class="how">
+    <summary>How do I get the certificates?</summary>
+    <ul>
+      <li><b>Terminal:</b> <code>openssl s_client -connect yoursite.com:443 -servername yoursite.com -showcerts &lt;/dev/null</code>. Paste the whole output; certwatch picks out the certificates.</li>
+      <li><b>Browser:</b> padlock → Connection is secure → Certificate → Details → Export (PEM, "with chain").</li>
+      <li><b>CLI:</b> <code>certwatch yoursite.com</code> connects and checks live, including trust, TLS version and old-protocol support. A browser page can't open raw TLS connections.</li>
+    </ul>
+  </details>
+
+  <textarea id="pem" rows="8" spellcheck="false" placeholder="-----BEGIN CERTIFICATE-----&#10;MIID…&#10;-----END CERTIFICATE-----" aria-label="PEM certificates"></textarea>
+  <div class="bar">
+    <label>Hostname <input id="host" placeholder="optional, e.g. www.test.local" spellcheck="false"></label>
+    <label>Warn within <input id="warn" type="number" min="1" max="365" value="30"> days</label>
+    <span class="presets">Try: <button data-x="chain.pem">good chain</button><button data-x="weak.pem">weak cert</button><button data-x="selfsigned-ec.pem">self-signed</button><button data-x="out-of-order.pem">broken chain</button></span>
+  </div>
+  <p id="err" class="err" hidden></p>
+
+  <section id="result" hidden>
+    <div class="head">
+      <div id="badge" class="badge"></div>
+      <div><div id="days" class="days"></div><div id="sum" class="muted"></div></div>
+    </div>
+    <div id="findings"></div>
+    <h2>Chain</h2>
+    <div id="chain"></div>
+  </section>
+
+  <footer>
+    Also by zetatg:
+    <a href="https://zetatg.github.io/headercheck/">headercheck</a> ·
+    <a href="https://zetatg.github.io/lockdown/">lockdown</a> ·
+    <a href="https://zetatg.github.io/rosetta/">rosetta</a>.
+    <a href="https://github.com/zetatg/certwatch">Source</a>
+  </footer>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>
